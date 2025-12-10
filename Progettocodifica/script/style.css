@@ -1,0 +1,444 @@
+.hl-person      { background: #fff2a8; }   
+.hl-epithet     { background: #e8ccff; }   
+.hl-place       { background: #c8e7ff; }   
+.hl-date        { background: #ffd9e6; }   
+.hl-org         { background: #d4ffd4; }   
+.hl-quote       { background: #f0e0ff; }  
+.hl-publisher   { background: #ffe0b3; }   
+.hl-foreign     { background: #d9fff8; }   
+.hl-corr        { background: #ffcccc; }   
+.hl-opere       { background: #fff6cc; }
+
+/* Reset minimal */
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    font-weight: 600;
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* TITOLO SITO */
+.logo a {
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.logo {
+    margin-top: 20px;
+}
+
+.logo a:hover {
+    color: #0077cc;
+    text-decoration: underline;
+}
+
+
+/* DESCRIZIONI */
+.desc {
+    width: 80%;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+
+/* NAVBAR */
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #0077cc;
+}
+
+.navbar .dropbtn {
+    color: #333;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.navbar .dropbtn:hover {
+    color: #0077cc;
+}
+
+
+.nameproject {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    min-width: 150px;
+    padding: 8px 0;
+    z-index: 99;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+.dropdown-content a:hover {
+    background: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
+/* MENU PARAGRAFI */
+#menu-paragrafi {
+    margin: 30px auto;
+    width: 80%;
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#menu-paragrafi h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+#menu-paragrafi ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+#menu-paragrafi li {
+    margin: 5px 0;
+}
+
+#menu-paragrafi a {
+    text-decoration: none;
+    color: #0056b3;
+    font-size: 18px;
+    padding: 4px 8px;
+    display: inline-block;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+#menu-paragrafi a:hover {
+    background: #e6f0ff;
+    color: #003d80;
+}
+
+#menu-articoli {
+    margin: 30px auto;
+    width: 80%;
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.articolo-block {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.titolo-articolo {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #002c6d;
+}
+
+.lista-paragrafi {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-paragrafi li {
+    margin: 6px 0;
+}
+
+.lista-paragrafi a {
+    text-decoration: none;
+    font-size: 17px;
+    color: #0056b3;
+    transition: 0.2s;
+}
+
+.lista-paragrafi a:hover {
+    color: #003a80;
+    text-decoration: underline;
+}
+
+/* FENOMENI */
+#fenomeni {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.bottoni_fenomeni button {
+    margin: 5px;
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.bottoni_fenomeni button:hover {
+    background: #eaeaea;
+}
+
+.bottoni_fenomeni button.active {
+    background: #d0e7ff;   /* colore azzurrino o quello che vuoi */
+    border-color: #99c2ff;
+    font-weight: bold;
+}
+
+
+
+/* ---- LAYOUT PAGINE ---- */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 20px auto;
+}
+
+.text {
+    width: 90%;
+    margin: 40px auto;
+    padding-left: 20px;
+}
+
+/* immagine più grande */
+.box {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+}
+
+/* testo giustificato e più stretto */
+.boxtext {
+    flex: 2.5;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    min-width: 520px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+/* immagine */
+.box img {
+    width: 100px;;
+    height: auto; 
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+
+
+/* FOOTER */
+footer {
+    background: #fafafa;
+    padding: 40px 0;
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+footer h2 {
+    font-size: 18px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Rimuove lo stile blu dai link dei fenomeni */
+.persName,
+.placeName,
+.orgName,
+.opere,
+.casaeditrice a {
+    color: inherit;              
+    text-decoration: none;      
+}
+
+.placeName a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+.persName:hover,
+.placeName:hover,
+.orgName:hover,
+.opere:hover,
+.casaeditrice:hover {
+    text-decoration: underline;  /* opzionale: leggero feedback al passaggio */
+}
+/* Originale sempre visibile */
+.sic {
+    display: inline;
+}
+
+/* Correzione nascosta finché non clicchi il bottone */
+.corr {
+    display: none;
+}
+
+/* Quando clicchi il bottone "Correzioni" */
+.corr.hl-corr {
+    display: inline;
+}
+
+
+
+
+
+
+/* Contenitore dell’immagine facsimile */
+.facsimile-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 859.4px;      /* larghezza reale dell'immagine */
+}
+
+/* L’immagine deve restare nelle dimensioni reali */
+.facsimile {
+    width: 859.4px !important;  /* forza la dimensione corretta */
+    height: auto;
+    display: block;
+}
+
+/* Layer che contiene le zone */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 859.4px;    /* deve corrispondere alla larghezza dell’immagine */
+    height: auto;     /* si adatta */
+}
+
+/* Regione evidenziabile */
+.zone-overlay {
+    position: absolute;
+    border: 2px;
+    pointer-events: none;  /* non blocca clic sull'immagine */
+    transition: background 0.2s, border 0.2s;
+}
+
+/* Quando un paragrafo viene selezionato */
+.zone-overlay.active {
+    border-color: rgba(0, 140, 255, 0.8);
+    background-color: rgba(0, 140, 255, 0.25);
+}
+
+
+.versi {
+    text-align: center;   /* centra il blocco intero */
+    margin: 20px 0;
+}
+
+.verso {
+    display: block;
+    text-align: left;     /* i versi restano allineati tra loro */
+    margin: 3px auto;     /* centra il blocco dei versi */
+    width: fit-content;   /* larghezza esatta della riga */
+}
+
+/* Navbar normale all'inizio */
+header {
+    position: relative;    /* NON sticky in cima */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: opacity 0.4s ease, background 0.3s ease;
+}
+
+/* Versione sticky quando l’utente scrolla */
+header.nav-fixed {
+    position: fixed;
+    top: 0;
+    opacity: 1;
+    background: #ffffffcc;   /* leggero vetro */
+    backdrop-filter: blur(6px);
+}
+
+.milestone-rule {
+    border: none;
+    border-top: 1px solid #000;
+    margin: 10px 0;
+    width: 80%;
+}
+
+
+
+

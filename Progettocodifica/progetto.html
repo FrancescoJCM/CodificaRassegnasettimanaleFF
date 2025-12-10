@@ -1,0 +1,1283 @@
+<!DOCTYPE HTML><html xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>Progetto di Codifica di Testi</title>
+      <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.1/themes/base/jquery-ui.css"><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="https://code.jquery.com/ui/1.13.1/jquery-ui.js"></script><script src="script/script.js"></script><link rel="stylesheet" href="script/style.css">
+   </head>
+   <body>
+      <header>
+         <nav>
+            <div class="navbar"><a class="nameproject" href="https://github.com/angelodel80/corsoCodifica">Codifica di Testi</a><a href="#">Home</a><a href="#menu-articoli">Paragrafi</a><div class="dropdown"><button class="dropbtn">Pagine
+                     <i class="fa fa-caret-down"></i></button><div class="dropdown-content"><a href="#Pag1">Pagina 1</a><a href="#Pag2">Pagina 2</a><a href="#Pag3">Pagina 3</a><a href="#Pag4">Pagina 4</a><a href="#Pag5">Pagina 5</a><a href="#Pag6">Pagina 6</a><a href="#Pag7">Pagina 7</a><a href="#Pag8">Pagina 8</a><a href="#Pag9">Pagina 9</a></div>
+               </div><a href="#about">About</a></div>
+         </nav>
+      </header>
+      <div class="logo"><a href="https://rassegnasettimanale.animi.it/" target="_blank"><img src="Logo.png" alt="La rassegna settimanale di politica"></a></div>
+      <div class="desc">
+         <div>
+            <h2>Descrizione della Fonte:</h2>
+            <p><a class="placeName" href="https://it.wikipedia.org/wiki/Roma" target="_blank">Roma</a> <span class="casaeditrice"><a href="https://it.wikipedia.org/wiki/Barbera_(casa_editrice)">Casa Editrice Barbera</a></span> <span class="date">1878</span></p>
+            <p><strong>Titolo:</strong> <span class="opere">La Rassegna Settimanale</span></p>
+            <p><strong>Sottotitolo:</strong> <span class="opere">di politica, scienze, lettere ed arti</span></p>
+            <p><strong>Fondatori: </strong><a class="persName" href="https://www.treccani.it/enciclopedia/leopoldo-franchetti_%28Dizionario-Biografico%29/" target="_blank">Leopoldo Franchetti</a>, <a class="persName" href="https://www.treccani.it/enciclopedia/sonnino-sidney-costantino-barone/" target="_blank">Sydney Sonnino</a></p><strong>Serie codificata:</strong><p>Volume 1: capitoli 4, 25</p>
+            <p>Volume 2: capitoli 14, 19</p>
+         </div><br><div>
+            <h2>Descrizione del Manoscritto:</h2>
+            <div class="objectdesc">
+               <div class="supporto">
+                  <p><strong>Materiale:</strong> Paper</p>
+                  <p><strong>Supporto:</strong> Fogli di carta</p>
+                  <p><strong>Condizioni:</strong> Le pagine sono facilmente leggibili nonostante i minimi segni del tempo, rappresentati
+                     da piccole macchie nere e qualche accenno di deteriorazione.
+                     </p>
+               </div>
+               <div class="layout">
+                  <p><strong>Layout:</strong> Le pagine si presentano divise in due colonne rendendo la lettura scorrevvole.</p>
+               </div>
+            </div>
+         </div><br><div>
+            <h2>Descrizione della Codifica:</h2>
+            <p>Sono state effettuate le codifiche di cinque sezioni della Rassegna settimanale.</p>
+            <p>Gli articoli selezionati sono:
+               
+               <ul>
+                  <li>
+                     <span class="opere">Una questione sociale a Carrara</span>
+                     </li>
+                  <li>
+                     <span class="opere">Lettere militari, delle presenti condizioni dei capitani di fanteria</span>
+                     </li>
+                  <li>
+                     <span class="opere">Bibliografia</span>
+                     </li>
+                  <li>
+                     <span class="opere">Bibliografia</span>
+                     </li>
+                  <li>
+                     <span class="opere">Notizie</span>
+                     </li>
+               </ul>
+               </p>
+         </div>
+      </div>
+      <div id="fenomeni">
+         <ul class="bottoni_fenomeni"><button type="button" id="persone">Nomi di Persona</button><button type="button" id="epithet">Epithet</button><button type="button" id="luoghi">Nomi di Luoghi</button><button type="button" id="date">Date</button><button type="button" id="organizzazioni">Nomi di Organizzazioni</button><button type="button" id="citazioni">Citazioni</button><button type="button" id="opere">Opere</button><button type="button" id="casaeditrice">Casa Editrice</button><button type="button" id="foreign">Lingue Straniere</button><button type="button" id="correzioni">Correzioni</button></ul>
+      </div>
+      <div id="menu-articoli">
+         <h2>Articoli e Paragrafi</h2>
+         <div class="articolo-block">
+            <h3 class="titolo-articolo">UNA QUISTIONE SOCIALE A CARRARA</h3>
+            <ul class="lista-paragrafi">
+               <li><a href="#Paragrafo1_Una_questione_sociale_a_Carrara" onclick="evidenziaParagrafo('Paragrafo1_Una_questione_sociale_a_Carrara')">Paragrafo 1</a></li>
+               <li><a href="#Paragrafo2_Una_questione_sociale_a_Carrara" onclick="evidenziaParagrafo('Paragrafo2_Una_questione_sociale_a_Carrara')">Paragrafo 2</a></li>
+               <li><a href="#Paragrafo3_Una_questione_sociale_a_Carrara" onclick="evidenziaParagrafo('Paragrafo3_Una_questione_sociale_a_Carrara')">Paragrafo 3</a></li>
+               <li><a href="#Paragrafo4_Una_questione_sociale_a_Carrara" onclick="evidenziaParagrafo('Paragrafo4_Una_questione_sociale_a_Carrara')">Paragrafo 4</a></li>
+               <li><a href="#Paragrafo5_Una_questione_sociale_a_Carrara" onclick="evidenziaParagrafo('Paragrafo5_Una_questione_sociale_a_Carrara')">Paragrafo 5</a></li>
+            </ul>
+         </div>
+         <div class="articolo-block">
+            <h3 class="titolo-articolo">
+               LETTERE MILITARI
+               
+               Delle presenti condizioni dei capitani di fanteria
+               </h3>
+            <ul class="lista-paragrafi">
+               <li><a href="#Paragrafo1_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo1_Lettere_militari')">Paragrafo 1</a></li>
+               <li><a href="#Paragrafo2_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo2_Lettere_militari')">Paragrafo 2</a></li>
+               <li><a href="#Paragrafo3_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo3_Lettere_militari')">Paragrafo 3</a></li>
+               <li><a href="#Paragrafo4_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo4_Lettere_militari')">Paragrafo 4</a></li>
+               <li><a href="#Paragrafo5_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo5_Lettere_militari')">Paragrafo 5</a></li>
+               <li><a href="#Paragrafo6_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo6_Lettere_militari')">Paragrafo 6</a></li>
+               <li><a href="#Paragrafo7_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo7_Lettere_militari')">Paragrafo 7</a></li>
+               <li><a href="#Paragrafo8_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo8_Lettere_militari')">Paragrafo 8</a></li>
+               <li><a href="#Paragrafo9_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo9_Lettere_militari')">Paragrafo 9</a></li>
+               <li><a href="#Paragrafo10_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo10_Lettere_militari')">Paragrafo 10</a></li>
+               <li><a href="#Paragrafo11_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo11_Lettere_militari')">Paragrafo 11</a></li>
+               <li><a href="#Paragrafo12_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo12_Lettere_militari')">Paragrafo 12</a></li>
+               <li><a href="#Paragrafo13_Lettere_militari" onclick="evidenziaParagrafo('Paragrafo13_Lettere_militari')">Paragrafo 13</a></li>
+            </ul>
+         </div>
+         <div class="articolo-block">
+            <h3 class="titolo-articolo">
+               BIBLIOGRAFIA
+               
+               Letteratura e Filologia
+               </h3>
+            <ul class="lista-paragrafi">
+               <li><a href="#Paragrafo1_Bibliografia1" onclick="evidenziaParagrafo('Paragrafo1_Bibliografia1')">Paragrafo 1</a></li>
+               <li><a href="#Paragrafo2_Bibliografia1" onclick="evidenziaParagrafo('Paragrafo2_Bibliografia1')">Paragrafo 2</a></li>
+               <li><a href="#Paragrafo3_Bibliografia1" onclick="evidenziaParagrafo('Paragrafo3_Bibliografia1')">Paragrafo 3</a></li>
+            </ul>
+         </div>
+         <div class="articolo-block">
+            <h3 class="titolo-articolo">BIBLIOGRAFIA</h3>
+            <ul class="lista-paragrafi">
+               <li><a href="#Paragrafo1_Bibliografia2" onclick="evidenziaParagrafo('Paragrafo1_Bibliografia2')">Paragrafo 1</a></li>
+               <li><a href="#Paragrafo2_Bibliografia2" onclick="evidenziaParagrafo('Paragrafo2_Bibliografia2')">Paragrafo 2</a></li>
+               <li><a href="#Paragrafo3_Bibliografia2" onclick="evidenziaParagrafo('Paragrafo3_Bibliografia2')">Paragrafo 3</a></li>
+               <li><a href="#Paragrafo4_Bibliografia2" onclick="evidenziaParagrafo('Paragrafo4_Bibliografia2')">Paragrafo 4</a></li>
+               <li><a href="#Paragrafo5_Bibliografia2" onclick="evidenziaParagrafo('Paragrafo5_Bibliografia2')">Paragrafo 5</a></li>
+            </ul>
+         </div>
+         <div class="articolo-block">
+            <h3 class="titolo-articolo">NOTIZIE</h3>
+            <ul class="lista-paragrafi">
+               <li><a href="#Paragrafo1_Notizie" onclick="evidenziaParagrafo('Paragrafo1_Notizie')">Paragrafo 1</a></li>
+               <li><a href="#Paragrafo2_Notizie" onclick="evidenziaParagrafo('Paragrafo2_Notizie')">Paragrafo 2</a></li>
+               <li><a href="#Crediti_Notizie" onclick="evidenziaParagrafo('Crediti_Notizie')">Paragrafo 3</a></li>
+            </ul>
+         </div>
+      </div>
+      <div class="text">
+         <h2 id="Pag1">Pagina 1:</h2>
+         <div id="img1">
+            <div class="container">
+               <div class="box"><a href="./pages/img1.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img1.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo1_Una_questione_sociale_a_Carrara" style="left:44px;&#xA;                top:226px;&#xA;&#xA;                width:376px;&#xA;&#xA;                height:678px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Una_questione_sociale_a_Carrara" style="left:45px;&#xA;                top:911px;&#xA;&#xA;                width:382px;&#xA;&#xA;                height:286px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Una_questione_sociale_a_Carrara" style="left:431px;&#xA;                top:215px;&#xA;&#xA;                width:381px;&#xA;&#xA;                height:190px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo3_Una_questione_sociale_a_Carrara" style="left:430px;&#xA;                top:406px;&#xA;&#xA;                width:381px;&#xA;&#xA;                height:584px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo4_Una_questione_sociale_a_Carrara" style="left:431px;&#xA;                top:993px;&#xA;&#xA;                width:376px;&#xA;&#xA;                height:203px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <h2 class="titolo center">UNA QUISTIONE SOCIALE A CARRARA</h2>
+                  <div class="paragrafo" id="Paragrafo1_Una_questione_sociale_a_Carrara">
+                     <br>
+                     Due anni fa, quasi nessuno parlava della questione so-
+                     <br>
+                     ciale in <a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a>, e chi ne parlava era tenuto per uno che si
+                     <br>
+                     dilettasse in duelli con i mulini a vento. Oggi non v'è uomo
+                     <br>
+                     politico di qualche valore, si chiami esso <a class="persName" href="https://www.treccani.it/enciclopedia/agostino-bertani_(Dizionario-Biografico)/" target="_blank">Bertani</a>,              <a class="persName" href="https://it.wikipedia.org/wiki/Marco_Minghetti" target="_blank">Minghetti</a>,
+                     <br>
+                     o abbia un nome meno conosciuto, che non si senta, nei suoi
+                     <br>
+                     discorsi agli elettori, obbligato a toccar della questione
+                     <br>
+                     sociale. Questa disgraziatamente principia ad imporsi da
+                     <br>
+                     sè, e spesso sotto la sua forma peggiore. Pare che il 
+                     <br>
+                     nostro vecchio spirito settario voglia non più scomparire
+                     <br>
+                     o mutare del tutto natura, ma pigliare una forma nuova;
+                     <br>
+                     cessare di essere semplicemente politico per divenire inter-
+                     <br>
+                     nazionale.È un fatto concordemente affermato che i paesi
+                     <br>
+                     di <a class="placeName" href="https://it.wikipedia.org/wiki/Romagna" target="_blank">Romagna</a>, per esempio, notissimi per le loro società se-
+                     <br>
+                     grete d'una volta, sono quelli appunto sui quali la pianta
+                     <br>
+                     dell'<span class="orgName">Internazionale</span> ha comiciato già a stendere più larghe
+                     <br>
+                     radici. E ci troviamo in questa disgraziata condizione che,
+                     <br>
+                     non studiata nè presa in mano dalle classi agiate, questa qui-
+                     <br>
+                     stione, dove s'affaccia nelle varie parti d'<a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a>, sorge sotto for-
+                     <br>
+                     ma di una quistione di sicurezza pubblica. Onde s'impone
+                     <br>
+                     la necessità di reprimere prima d'ogni altra cosa le manife-
+                     <br>
+                     stazioni esterne al male, e l'indole stessa di queste mani-
+                     <br>
+                     festazioni toglie a coloro che sono minacciati da esse la se-
+                     <br>
+                     renità di giudizio necessaria per rintracciarne l'origine ed
+                     <br>
+                     osservarla. Così le nostre classi agiate passano dall'igno-
+                     <br>
+                     anza del pericolo alla paura del medismo senza transi-
+                     <br>
+                     zione, senza aver avuto agio di scorgerne l'indole e le
+                     <br>
+                     cagioni e, consigliate dalla paura, non vedono rimedio che 
+                     <br>
+                     nelle represioni. Sicchè proseguendo in <a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a> per la via
+                     <br>
+                     che accenniamo, le rappresaglie chiamando rappresaglie,
+                     <br>
+                     siamo minacciati di cadere alla lunga in una guerra di classi
+                     <br>
+                     più o meno palese dove i due avversari non saranno stati
+                     <br>
+                     mai a contatto altro che per battersi, e non avranno cessato
+                     <br>
+                     un momento d'ignorarsi assolutamente l'un l'altro. Di quan-
+                     <br>
+                     do in quando, ora in una parte ora nell'altra d' <a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a>, si
+                     <br>
+                     manifestano i sintomi di una siffatta condizione di cose. Le
+                     <br>
+                     forme variano a seconda dei luoghi e delle circostanze, a
+                     <br>
+                     seconda dlle cagioni del disordine, ma v'è sempre un fatto
+                     <br>
+                     costante ed è che di fronte a questo problema, l'organismo
+                     <br>
+                     governativo non offre risorse e non ha altri mezzi che i
+                     <br>
+                     <a class="orgName" href="https://it.wikipedia.org/wiki/Arma_dei_Carabinieri" target="_blank">carabinieri</a>, le guardie di <a class="orgName" href="O_QUEST" target="_blank">questura</a> e la truppa. E ne tro-
+                     <br>
+                     viamo un esempio di più in ciò che sta adesso accadendo a
+                     <br>
+                     <a class="placeName" href="https://www.geonames.org/3181928" target="_blank">Carrara</a>.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo2_Una_questione_sociale_a_Carrara">
+                     <br>
+                     Il paese di <a class="placeName" href="https://www.geonames.org/3181928" target="_blank">Carrara</a> è noto a tutti perchè la la fama dei suoi
+                     <br>
+                     marmi corre il mondo, e le sue cave sono sorgente di pro-
+                     <br>
+                     duzione e di ricchezza per l' <a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a>. In quel <span class="orgName">Comune</span>, com-
+                     <br>
+                     presa l'<a class="placeName" href="https://it.wikipedia.org/wiki/Avenza" target="_blank">Avenza</a> e la <a class="placeName" href="https://www.geonames.org/3174504" target="_blank">Marina</a>, sono continuamente agglomerati
+                     <br>
+                     ed occupati molti lavoranti ed operai che ascendono ad
+                     <br>
+                     oltre 4000, divisi in tante piccole classi; dai minatori e
+                     <br>
+                     cavatori, fino agli stazzatori, e a quei valenti scalpellini
+                     <br>
+                     di cui si vanta <a class="placeName" href="https://www.geonames.org/3176959" target="_blank">Firenze</a>, e che incontriamo spesso negli studi
+                     <br>
+                     di scultori stranieri. La massima parte di cotesti operai
+                     <br>
+                     mena una vita tristissima. Vivono segregati da ogni con-
+                     <br>
+                     tatto civile, e della istruzione, in cui il <a class="orgName" href="https://it.wikipedia.org/wiki/Comune_(ordinamento_italiano)" target="_blank">Comune</a> spende vi-
+                     <br>
+                     stose somme, non profittano affatto. Essi partono la mattina
+                     <br>
+                     dal paese con una fiasca d'acqua e un pane; fanno delle
+                     <br>
+                     miglia per sentieri fangosi e raggiungono il luogo del lavoro,
+                     <br>
+                     solitudine aspra e selvaggia degna spesso di un nido d'aqui-
+                     <br>
+                     le, esposta sempre al sole che acceca e brucia su quelle
+                     <br>
+                     nude biancane, o alla pioggia, che mutata in torrenti, tra-
+                     <br>
+                     scina i ciottoli e le scaglie del marmo. Là si prepara e si
+                     <br>
+                     accende la mina, cagione non di rado di brutti accidenti,
+                     <br>
+                     che stacca il blocco, il quale va rovinando giù lungo la
+                     <br>
+                     costa, quando non balza spaventosamente, battendo a dritta
+                     <br>
+                     e a sinistra, ferendo spesso, uccidendo qualche volta uo-
+                     <br>
+                     mini che attendono ad altri lavori. Ormai le disgrazie sono
+                     <br>
+                     così frequenti, che nessuno se ne occupa più; nessuno sor-
+                     <br>
+                     veglia seriamente che siano presi dei provvedimenti per
+                     <br>
+                     la sicurezza dei lavoranti; e si lascia che lo scoppio delle
+                     <br>
+                     mine si avverta nel modo primitivo per mezzo di ragazzi
+                     <br>
+                     che corrono gridando; mezzo per lo più incompleto e insuf-
+                     <br>
+                     ficiente.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo3_Una_questione_sociale_a_Carrara">
+                     <br>
+                     I salari variano a seconda delle categorie degli operai;
+                     <br>
+                     ma il maggior numero di essi ha da due lire a due lire e
+                     <br>
+                     mezzo il giorno. Accumulano una parte del danaro per
+                     <br>
+                     consumarlo la domenica a mangiare un po' meglio, e a bere
+                     <br>
+                     un po' troppo. In cotesto centro di uomini, che certo non si
+                     <br>
+                     occupano di politica, abbandonati completamente a sè stessi,
+                     <br>
+                     alle fatiche, ai pericoli del loro lavoro e da chi li impiega e
+                     <br>
+                     dalle autorità; e che non sanno altro di chi li fa lavorare
+                     <br>
+                     se non che l'opera loro serve ad arricchirli, l'<span class="orgName">Internazionale</span>,
+                     <br>
+                     più avveduta del <a class="orgName" href="https://it.wikipedia.org/wiki/Governo" target="_blank">Governo</a>, dei signori e della borghesia,
+                     <br>
+                     ha trovato un terreno facile per seminare le sue teorie e
+                     <br>
+                     l'odio per le classi abbienti. Così è sorta fra loro una so-
+                     <br>
+                     cietà detta la Spartana, non dall'antica <a class="placeName" href="https://www.geonames.org/253394" target="_blank">Sparta</a>, ma dal verbo
+                     <br>
+                     spartire; parola di etimologia inesatta e di esattissimo con-
+                     <br>
+                     cetto. I proprietari lo sanno, ma non vogliono darle perso
+                     <br>
+                     per non darsene pensiero. Pare che essi considerino tutto
+                     <br>
+                     questo come roba che non li riguarda e di competenza esclu-
+                     <br>
+                     siva delle autorità di pubblica sicurezza, e che ignorino
+                     <br>
+                     quale importante ufficio pubblico imponga loro la po-
+                     <br>
+                     sizione sociale. Molti di essi hanno abbandonato anco le cose
+                     <br>
+                     comune; sperano che non succeda mai nulla, e in tutti
+                     <br>
+                     i casi contano sulla protezione di una compagnia o di un bat-
+                     <br>
+                     taglione di soldati. Difatti, allorchè, e non è gran tempo, si
+                     <br>
+                     scoprì che cotesta società Spartana era in intimo rapporto
+                     <br>
+                     cogli operai internazionali dei cantieri della <span class="placeName">Spezia</span>, dove
+                     <br>
+                     si ebbe timore di un colpo di mano e si accrebbero le guar-
+                     <br>
+                     die e le sentinelle, anche a <a class="placeName" href="https://www.geonames.org/3181928" target="_blank">Carrara</a> la guarnigione fu por-
+                     <br>
+                     tata da una a due compagnie. E probabilmente questo
+                     <br>
+                     fatto bastò allora a calmare gli animi turbati di alcuni cit-
+                     <br>
+                     tadini, che sempre coll'aumento di nuove truppe risolvereb-
+                     <br>
+                     bero le questioni della educazione popolare, e dei rapporti
+                     <br>
+                     colle classi lavoratrici. In questi ultimi giorni i sintomi
+                     <br>
+                     di agitazione si sono rinnovati. Sono dimostrazioni di strada
+                     <br>
+                     poco importanti per sè stesse, ma alla nuova manifestazione
+                     <br>
+                     del male non si pensa di provvedere che con una nuova
+                     <br>
+                     dose del solito rimedio: più truppa e più <a class="orgName" href="https://it.wikipedia.org/wiki/Arma_dei_Carabinieri" target="_blank">carabinieri</a>.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo4_Una_questione_sociale_a_Carrara">
+                     <br>
+                     Ma, se i signori e la borghesia non fanno nulla, e non
+                     <br>
+                     si danno la pena di studiare quelle speciali condizioni locali,
+                     <br>
+                     neanche v'è da sperare molto dalll'autorità governativa. Essa
+                     <br>
+                     è rappresentata in <a class="placeName" href="https://www.geonames.org/3181928" target="_blank">Carrara</a> dal pretore, dal delegato e dal
+                     <br>
+                     maresciallo dei <a class="orgName" href="https://it.wikipedia.org/wiki/Arma_dei_Carabinieri" target="_blank">carabinieri</a>. Il primo occupato, quasi assor-
+                     <br>
+                     bito dai giudizi e dalle istruzioni penali; gli altri due, rap-
+                     <br>
+                     presentanti diretti dell'autorità politica, anche se eccellenti,
+                     <br>
+                     non possono avere studi, cognizioni, larghezza d'idee suffi-
+                     <br>
+                     ciente a vedere e comprendere il lato sociale ed economico 
+                     <br>
+                     di quella situazione. Forse il pretore penserà, coll'ammo-
+                     <br>
+                     nizione, a condurre fino al domicilio coatto i caporioni di
+                     <br>
+                     quella specie di sètta, se ciò non parrà impolitico ai supe-
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag2">Pagina 2:</h2>
+         <div id="img2">
+            <div class="container">
+               <div class="box"><a href="./pages/img2.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img2.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo4_Una_questione_sociale_a_Carrara" style="left:87px;&#xA;                top:97px;&#xA;&#xA;                width:382px;&#xA;&#xA;                height:123px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo5_Una_questione_sociale_a_Carrara" style="left:87px;&#xA;                top:222px;&#xA;&#xA;                width:383px;&#xA;&#xA;                height:106px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <div class="paragrafo" id="">
+                     <br>
+                     riori. Certo al primo cenno di moto, al primo spargimento
+                     <br>
+                     di sangue, e non ce lo auguriamo, saremo meglio informati
+                     <br>
+                     di ora, perchè allora, allora soltanto, il governo saprà ordi-
+                     <br>
+                     nare un'inchiesta. Che cosa si aspetti non si sa. Ci può 
+                     <br>
+                     essere qualche dubbio al mondo, che da un tale stato di cose
+                     <br>
+                     debbano sorgere, prima o poi, seri pericoli? Questo dubbio 
+                     <br>
+                     solamente non basterebbe ad imporre il fatto agli studi
+                     <br>
+                     dell'autorità sociale?
+                     </div>
+                  <div class="paragrafo" id="Paragrafo5_Una_questione_sociale_a_Carrara">
+                     <br>
+                     Se percorriamo l'<a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a> da un capo all'altro, noi trovia-
+                     <br>
+                     mo, dove più, dove meno, sotto mille forme, materia quasi
+                     <br>
+                     continua alle stesse osservazioni. E dove più dove meno
+                     <br>
+                     troviamo egualmente inconsci dei pericoli che minacciano il
+                     <br>
+                     nostro avvenire così la nostra borghesia come il nostro go-
+                     <br>
+                     verno che la rappresenta fedelmente.
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag3">Pagina 3:</h2>
+         <div id="img3">
+            <div class="container">
+               <div class="box"><a href="./pages/img3.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img3.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo1_Lettere_militari" style="left:60px;&#xA;                top:424px;&#xA;&#xA;                width:374px;&#xA;&#xA;                height:107px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Lettere_militari" style="left:61px;&#xA;                top:534px;&#xA;&#xA;                width:368px;&#xA;&#xA;                height:90px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo3_Lettere_militari" style="left:63px;&#xA;                top:630px;&#xA;&#xA;                width:376px;&#xA;&#xA;                height:346px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo4_Lettere_militari" style="left:66px;&#xA;                top:977px;&#xA;&#xA;                width:376px;&#xA;&#xA;                height:158px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo4_Lettere_militari" style="left:441px;&#xA;                top:81px;&#xA;&#xA;                width:378px;&#xA;&#xA;                height:27px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo5_Lettere_militari" style="left:441px;&#xA;                top:107px;&#xA;&#xA;                width:376px;&#xA;&#xA;                height:142px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo6_Lettere_militari" style="left:441px;&#xA;                top:249px;&#xA;&#xA;                width:372px;&#xA;&#xA;                height:346px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo7_Lettere_militari" style="left:441px;&#xA;                top:594px;&#xA;&#xA;                width:375px;&#xA;&#xA;                height:164px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo8_Lettere_militari" style="left:441px;&#xA;                top:756px;&#xA;&#xA;                width:378px;&#xA;&#xA;                height:297px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo9_Lettere_militari" style="left:443px;&#xA;                top:1054px;&#xA;&#xA;                width:378px;&#xA;&#xA;                height:85px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <h2 class="titolo center">
+                     LETTERE MILITARI
+                     <br>
+                     Delle presenti condizioni dei capitani di fanteria
+                     </h2>
+                  <div class="paragrafo" id="Paragrafo1_Lettere_militari">
+                     <br>
+                     Una delle più tristi conseguenze che nascono dalle stret-
+                     <br>
+                     tezze finanziarie dello <a class="orgName" href="https://it.wikipedia.org/wiki/Stato" target="_blank">Stato</a>, come da quelle delle famiglie,
+                     <br>
+                     si è, che non si provvede se non a quei bisogni la cui ne-
+                     <br>
+                     cessità si fa sentire in modo inesorabile, trascurando que-
+                     <br>
+                     gli altri, non meno essenziali, ai quali si può altrimenti ri-
+                     <br>
+                     mediare comecchessia, anche a costo che ne debbano seguire
+                     <br>
+                     poi danni forse irreparabili.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo2_Lettere_militari">
+                     <br>
+                     Di siffatte trascuranze, imposte dalle poco floride con-
+                     <br>
+                     dizioni finanziarie dell’<a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a>, una ve ne ha, che oltre al
+                     <br>
+                     danno reale che va recando e alle dannose conseguenze
+                     <br>
+                     che minaccia per l'avvenire, assume anche il carattere di
+                     <br>
+                     una vera crudeltà verso una classe di persone altamente
+                     <br>
+                     benemerite.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo3_Lettere_militari">
+                     <br>
+                     Una buona parte degli ufficiali che tengono al presente
+                     <br>
+                     il comando delle nostre compagnie di fanteria accorsero
+                     <br>
+                     volontari sotto le bandiere nel <span class="date">1859</span>, e fecero di poi tutte
+                     <br>
+                     le campagne di guerra per le quali l’<a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a> giunse alla
+                     <br>
+                     mèta delle sue aspirazioni. La loro vita fu operosissima in
+                     <br>
+                     questi venti anni, sia per le lotte sostenute contro lo stra-
+                     <br>
+                     niero, sia per la repressione del brigantaggio, sia per l’in-
+                     <br>
+                     cessante cura della istruzione e della educazione del soldato.
+                     <br>
+                     Quest’ultimo compito divenne laboriosissimo specialmente
+                     <br>
+                     dopo la riduzione della ferma sotto le armi a tre anni no-
+                     <br>
+                     minali, che nel fatto poi sono due anni e mezzo, e dopo
+                     <br>
+                     che venne introdotta una nuova tattica della <a class="orgName" href="https://it.wikipedia.org/wiki/Fanteria" target="_blank">fanteria</a>. Non
+                     <br>
+                     si tratta più, come per lo passato, di stare ogni giorno
+                     <br>
+                     alcune ore in piazza d’arme per far eseguire alle truppe
+                     <br>
+                     movimenti compassati. Si tratta ora di continue corse per
+                     <br>
+                     ogni sorta di terreni, e di preferenza <span class="sic">pei</span><span class="corr">per i</span> più difficili; di
+                     <br>
+                     frequenti passeggiate militari per dare ai soldati l’attitu-
+                     <br>
+                     dine a sostenere le fatiche delle lunghe marce; di campi
+                     <br>
+                     di brigata ai quali tutti i reggimenti intervengono annual-
+                     <br>
+                     mente; di grandi manovre alle quali interviene ogni anno
+                     <br>
+                     buona parte dell’<a class="orgName" href="https://it.wikipedia.org/wiki/Esercito" target="_blank">esercito</a>, e nelle quali assai di frequente
+                     <br>
+                     le fatiche superano quelle della vera guerra.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo4_Lettere_militari">
+                     <br>
+                     E tutto ciò sta bene; giacché non sarebbe possibile di
+                     <br>
+                     avere altrimenti, colle ferme attuali, un esercito serio ed
+                     <br>
+                     agguerrito. Ma queste fatiche, che il soldato sopporta per
+                     <br>
+                     poco più di 30 mesi negli anni della gioventù, e non sono
+                     <br>
+                     quindi eccessive per lui, lo sono per l’ufficiale; il quale
+                     <br>
+                     col dedicarsi al servizio dello <a class="orgName" href="https://it.wikipedia.org/wiki/Stato" target="_blank">Stato</a> si destina a sopportarle
+                     <br>
+                     fino ad un’età relativamente avanzata. Andando avanti ne-
+                     <br>
+                     gli anni, le sue forze vanno a poco a poco scemando; e
+                     <br>
+                     allora appunto che, raggiunto il grado di capitano, <span class="sic">gl’</span><span class="corr">gli</span> in-
+                     <br>
+                     combe una maggiore responsabilità, comincia a venirgli meno
+                     <br>
+                     la resistenza alle fatiche e la sua robustezza fisica va ra-
+                     <br>
+                     pidamente logorandosi.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo5_Lettere_militari">
+                     <br>
+                     Secondo i nostri ordinamenti militari, l’obbligo del ser-
+                     <br>
+                     vizio che debbono prestare i cittadini è limitato fino al-
+                     <br>
+                     l’età di 39 anni. A un dipresso identico è il limite d’età
+                     <br>
+                     per il servizio militare negli altri paesi d’<a class="placeName" href="https://it.wikipedia.org/wiki/Europa" target="_blank">Europa</a>; e ciò
+                     <br>
+                     perchè è generalmente ammesso che sui 40 anni un uomo
+                     <br>
+                     più non è capace di resistere alle fatiche della vita mili-
+                     <br>
+                     tare se non nei gradi superiori, nei quali non si cammina
+                     <br>
+                     più a piedi e, tranne circostanze straordinarie, maggiori
+                     <br>
+                     sono i comodi anche in mezzo ai disagi della guerra.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo6_Lettere_militari">
+                     <br>
+                     Se fosse possibile regolare l'avanzamento in modo, che
+                     <br>
+                     sui 40 anni un ufficiale, dando prove sufficenti di capacità,
+                     <br>
+                     potesse venir promosso ai gradi superiori, la cosa andrebbe
+                     <br>
+                     meno male. Ma si è ben lungi da questo stato di cose.
+                     <br>
+                     Pochi sono gli ufficiali di <a class="orgName" href="https://it.wikipedia.org/wiki/Fanteria" target="_blank">fanteria</a> quali riescono ad es-
+                     <br>
+                     sere promossi, non già al grado di maggiore, ma a quello
+                     <br>
+                     di capitano prima di questa età; e molti, quando passano
+                     <br>
+                     capitani, l'hanno oltrepassata già da lungo tempo. La me-
+                     <br>
+                     dia dell’età degli attuali nostri capitani di fanteria s’av-
+                     <br>
+                     vicina più ai 50 anni che non ai 40, e per la più parte di
+                     <br>
+                     essi questo grado è l’ultimo della loro carriera. Ogni giorno
+                     <br>
+                     le marce a piedi divengono per essi più faticose. Le eser-
+                     <br>
+                     citazioni tattiche tengono dietro alle passeggiate militari,
+                     <br>
+                     le grandi manovre ai campi di brigata, ed essi sono sem-
+                     <br>
+                     pre davanti alle loro compagnie sostenuti solo dal senti-
+                     <br>
+                     mento del dovere, ma tristi, sfiduciati, stanchi. Questi
+                     <br>
+                     uomini, incanutiti sotto le armi, e verso i quali l'<a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a> ha
+                     <br>
+                     tanti obblighi di riconoscenza, sono davvero martiri del
+                     <br>
+                     dovere e sono veramente come i dannati ridotti a disperare,
+                     <br>
+                     perchè:
+                     
+                     <div class="versi">
+                        <div class="verso">Nulla speranza gli conforta mai.</div>
+                        <div class="verso">Non che di posa, ma di minor pena.</div>
+                     </div>
+                     </div>
+                  <div class="paragrafo" id="Paragrafo7_Lettere_militari">
+                     <br>
+                     E non creda il lettore che queste tinte siano cariche oltre
+                     <br>
+                     misura. A convincersene ne parli al primo ufficiale di <a class="orgName" href="https://it.wikipedia.org/wiki/Fanteria" target="_blank">fan-
+                        <br>
+                        teria</a> col quale s’imbatterà, e gli domandi quanti capitani
+                     <br>
+                     del suo reggimento sarebbero in grado di entrare in cam-
+                     <br>
+                     pagna. Se gli sarà risposto la metà, sarà molto, e forse
+                     <br>
+                     sarà troppo; giacché c’è da metter pegno, che di quella
+                     <br>
+                     metà di capitani giudicati atti ad entrare in campagna,
+                     <br>
+                     una buona metà almeno, anche senza esser tocca dal piombo
+                     <br>
+                     nemico, sarà costretta a rimanere indietro prima che la
+                     <br>
+                     guerra sia finita.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo8_Lettere_militari">
+                     <br>
+                     Non si tratta perciò soltanto di una questione di uma-
+                     <br>
+                     nità, ma si tratta anche e soprattutto di una questione
+                     <br>
+                     militare, che sotto un aspetto modesto nasconde una im-
+                     <br>
+                     portanza capitale. Egli è evidente, che se entrando in cam-
+                     <br>
+                     pagna una buona parte delle compagnie dovrà lasciar in-
+                     <br>
+                     dietro i suoi capitani, il danno che ne risulterà sarà grave
+                     <br>
+                     assai. Ma più grave ancora sarà il danno che risulterà dalla
+                     <br>
+                     mancanza di sufficente forza fisica nei capitani che entre-
+                     <br>
+                     ranno in campagna. Essi, se ne può esser certi, esauri-
+                     <br>
+                     ranno fino all’ ultimo centellino di energia per rimanere
+                     <br>
+                     alla testa dei propri soldati; ma si può egli ragionevol-
+                     <br>
+                     mente sperare che di questa energia ne rimarrà loro a suf-
+                     <br>
+                     ficenza per stabilire e sorvegliare a dovere una linea di
+                     <br>
+                     avamposti dopo una lunga marcia, e per trascinare all’at-
+                     <br>
+                     tacco la propria compagnia dopo lunghe ore di combatti-
+                     <br>
+                     mento sotto la sferza del sole, precedute da una marcia
+                     <br>
+                     notturna, da un lungo digiuno e da parecchie settimane e
+                     <br>
+                     mesi di bivacco? La forza morale può molto, ma non può
+                     <br>
+                     far sì che sia possibile ciò che non è possibile.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo9_Lettere_militari">
+                     <br>
+                     Vi fu chi sperò trovare un rimedio a questo stato dì
+                     <br>
+                     cose in un acceleramento generale di carriera; ma ben
+                     <br>
+                     presto dovette riconoscere, come già altri lo hanno dovuto
+                     <br>
+                     riconoscere prima di noi, che il grado di capitano costi-
+                     <br>
+                     tuirà sempre ciò che si suol dire il bastone da Maresciallo
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag4">Pagina 4:</h2>
+         <div id="img4">
+            <div class="container">
+               <div class="box"><a href="./pages/img4.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img4.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo9_Lettere_militari" style="left:54px;&#xA;                top:88px;&#xA;&#xA;                width:381px;&#xA;&#xA;                height:173px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo10_Lettere_militari" style="left:55px;&#xA;                top:261px;&#xA;&#xA;                width:376px;&#xA;&#xA;                height:174px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo11_Lettere_militari" style="left:55px;&#xA;                top:434px;&#xA;&#xA;                width:379px;&#xA;&#xA;                height:159px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo12_Lettere_militari" style="left:56px;&#xA;                top:594px;&#xA;&#xA;                width:379px;&#xA;&#xA;                height:95px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo13_Lettere_militari" style="left:55px;&#xA;                top:689px;&#xA;&#xA;                width:384px;&#xA;&#xA;                height:139px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <div class="paragrafo" id="">
+                     <br>
+                     della grande maggioranza degli ufficiali. Pare che ora si
+                     <br>
+                     stia studiando al <a class="orgName" href="https://it.wikipedia.org/wiki/Ministero_statale" target="_blank">Ministero</a> il modo di stabilire una posi-
+                     <br>
+                     zione intermedia fra l’attività e la giubilazione per acco-
+                     <br>
+                     gliervi quegli ufficiali, che senza aver diritto al riposo, non
+                     <br>
+                     hanno più attitudine al servizio attivo. Sarà questo un pal-
+                     <br>
+                     liativo costoso, che può essere utile ed anzi necessario ora
+                     <br>
+                     che le cose si sono lasciate venire allo stato presente, ma
+                     <br>
+                     che non risolverà se non incompletamente la questione, non
+                     <br>
+                     impedirà per l’avvenire il rapido logoramento dei quadri,
+                     <br>
+                     e priverà l'<a class="orgName" href="https://it.wikipedia.org/wiki/Esercito" target="_blank">esercito</a> attivo della cooperazione di molti spe-
+                     <br>
+                     rimentati ufficiali.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo10_Lettere_militari">
+                     <br>
+                     Giacché si è tanto copiato dalla <a class="placeName" href="https://it.wikipedia.org/wiki/Prussia" target="_blank">Prussia</a>, perchè non si
+                     <br>
+                     è fino ad ora copiato ciò che da essa si fa <span class="sic">pei</span><span class="corr">per i</span> capitani, e
+                     <br>
+                     che fin dalla nostra infanzia abbiamo sentito lodare quando
+                     <br>
+                     ancora non bastava che una cosa venisse di là per esser
+                     <br>
+                     creduta perfetta? Perchè non si mette a cavallo il capitano
+                     <br>
+                     di <a class="orgName" href="https://it.wikipedia.org/wiki/Fanteria" target="_blank">fanteria</a> acciò possa rimanere senza troppa fatica alla
+                     <br>
+                     testa dei suoi soldati, malgrado l'avanzata età, anche du-
+                     <br>
+                     rante le lunghe marce? Perchè non si forma una prima
+                     <br>
+                     classe di capitani largamente retribuita, che possa costi-
+                     <br>
+                     tuire un sufficente termine di carriera per gli ufficiali di
+                     <br>
+                     limitate aspirazioni?
+                     </div>
+                  <div class="paragrafo" id="Paragrafo11_Lettere_militari">
+                     <br>
+                     Di ciò si è parlato più volte. Anzi, del mettere a cavallo
+                     <br>
+                     i capitani di fanteria se ne discorre ogni anno nel <a class="orgName" href="https://it.wikipedia.org/wiki/Parlamento" target="_blank">Parla-
+                        <br>
+                        mento</a> in occasione della discussione del bilancio della
+                     <br>
+                     guerra. Si tratterebbe di una spesa di mezzo milione, <span class="sic">colla</span><span class="corr">con la</span>
+                     <br>
+                     quale si infonderebbe nelle file della nostra <a class="orgName" href="https://it.wikipedia.org/wiki/Fanteria" target="_blank">fanteria</a> un
+                     <br>
+                     vigore che le farà forse difetto, e non per colpa sua, il
+                     <br>
+                     giorno delle prove; e si compirebbe ad un tempo un atto
+                     <br>
+                     di umanità e di giustizia verso uomini che da lunghi anni
+                     <br>
+                     servono il Re ed il paese con amore, e che potrebbero per
+                     <br>
+                     tal modo servirli utilmente per molti anni ancora.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo12_Lettere_militari">
+                     <br>
+                     L’utilità, la convenienza di far ciò sono evidenti; e non
+                     <br>
+                     meno evidente è la buona volontà dei Ministri della guerra
+                     <br>
+                     che si sono succeduti. Eppure nei Reggimenti di <a class="orgName" href="https://it.wikipedia.org/wiki/Fanteria" target="_blank">fanteria</a>
+                     <br>
+                     quando si parla dei cavalli dei capitani se ne parla per
+                     <br>
+                     ironia, e non sono mancate su questo triste argomento nep-
+                     <br>
+                     pure le lepide illustrazioni dei giornali umoristici.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo13_Lettere_militari">
+                     <br>
+                     Gli è che tanti sono nell’<a class="orgName" href="https://it.wikipedia.org/wiki/Esercito" target="_blank">Esercito</a> i bisogni ai quali si
+                     <br>
+                     è costretti di provvedere a suon di quattrini, che non ne
+                     <br>
+                     rimane per provvedere a quelli cui pel momento si può
+                     <br>
+                     provvedere alla meglio a suon di gobba. Ma la guerra la
+                     <br>
+                     fanno gli uomini e non i bilanci; e se per risparmiare i
+                     <br>
+                     bilanci si sciupano gli uomini, e specialmente quelli che
+                     <br>
+                     debbono comandare agli altri, si corre il rischio di accor-
+                     <br>
+                     gersi poi troppo tardi, che l'economia che si è creduto di
+                     <br>
+                     fare fu scialacquo, crudele e irreparabile scialacquo. C
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag5">Pagina 5:</h2>
+         <div id="img5">
+            <div class="container">
+               <div class="box"><a href="./pages/img5.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img5.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo1_Bibliografia1" style="left:451px;&#xA;                top:594px;&#xA;&#xA;                width:397px;&#xA;&#xA;                height:184px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Bibliografia1" style="left:452px;&#xA;                top:778px;&#xA;&#xA;                width:395px;&#xA;&#xA;                height:404px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <h2 class="titolo center">
+                     BIBLIOGRAFIA
+                     <br>
+                     Letteratura e Filologia
+                     </h2>
+                  <div class="paragrafo" id="Paragrafo1_Bibliografia1">
+                     <br>
+                     <a class="persName" href="https://it.wikipedia.org/wiki/Demetrio_Livaditi" target="_blank">D.Lidivati</a>.  <span class="opere">Il Galateo letterario del XIX secolo</span>. —  <a class="placeName" href="https://it.wikipedia.org/wiki/Milano" target="_blank">Mi-
+                        <br>
+                        lano</a>,  <span class="date">1877</span>.
+                     <br>
+                     Se ci occupiamo di questo libretto, è unicamente perchè
+                     <br>
+                     rappresenta una tendenza del nostro paese e del nostro
+                     <br>
+                     tempo. L’autore nasconde sotto il titolo innocente del suo
+                     <br>
+                     opuscolo una forte invettiva contro ogni novità nell’arte
+                     <br>
+                     come nella critica, e si adira specialmente contro coloro che
+                     <br>
+                     osano studiare i libri tedeschi. La cosa non è nuova: ab-
+                     <br>
+                     biamo in <a class="placeName" href="https://it.wikipedia.org/wiki/Italia" target="_blank">Italia</a> una falange di uomini, che, ignorando com-
+                     <br>
+                     piutamente le lingue e le letterature straniere, urlano contro
+                     <br>
+                     coloro che le studiano e che credono necessario di studiarle.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo2_Bibliografia1">
+                     <br>
+                     Nè, veramente, metterebbe conto di occuparsi di loro, se non
+                     <br>
+                     ci fosse il pericolo che i giovani, se non altro per pigrizia,
+                     <br>
+                     dessero ascolto alle loro parole. E per questa ragione che noi
+                     <br>
+                     crediamo di dover rilevare alcuni errori del signor <a class="persName" href="https://it.wikipedia.org/wiki/Demetrio_Livaditi" target="_blank">Lidivati</a>
+                     <br>
+                     errori, se vogliamo, dettati a lui da un fervido amore di
+                     <br>
+                     patria, ma errori sempre, ed anzi tanto più pericolosi, per
+                     <br>
+                     chè abbigliati colla veste di un esagerato e falso patriot-
+                     <br>
+                     tismo. Scegliamo, tra mille, questo aureo periodo : <span class="citazione">« V’ha
+                        <br>
+                        chi ci ammonisce....doversi preferire le cronache, le fole
+                        <br>
+                        teutoniche, le leggende di frati ignoranti alle istorie; e i
+                        <br>
+                        rozzi canti delle plebi, o quelli di superstiziose e barbare
+                        <br>
+                        schiatte, alla divina arte culta dei preti, e la mitologia in-
+                        <br>
+                        diana e la teutonica alla greca ec. »</span>Prima di tutto no-
+                     <br>
+                     tiamo che il verbo preferire qui è fuor di luogo. Non si
+                     <br>
+                     tratta di preferire, ma di studiare anche le cronache e le
+                     <br>
+                     leggende; e di studiarle appunto perchè esse sono le fonti
+                     <br>
+                     delle storie posteriori. Stando a quello che dice il signor <a class="persName" href="https://it.wikipedia.org/wiki/Demetrio_Livaditi" target="_blank">Lidi-
+                        <br>
+                        vati</a>, quasi tutta la raccolta dei <span class="opere">
+                        <span class="foreign">Perum Italicarum Scrip-
+                           <br>
+                           tores</span>
+                        </span> sarebbe da gettare sul fuoco, perchè una gran parte
+                     <br>
+                     di quello che c’è dentro, c scritto da frati ignoranti. Che
+                     <br>
+                     il <span class="persName">Muratori</span> fosse pure, come noi, ammalato di germanismo?
+                     <br>
+                     Quanto poi ai <span class="citazione">« rozzi canti delle plebi, »</span> il signor <a class="persName" href="https://it.wikipedia.org/wiki/Demetrio_Livaditi" target="_blank">Livaditi</a>
+                     <br>
+                     sa senza dubbio che qualcheduno crede che da essi sieno
+                     <br>
+                     venuti formandosi dei grandi poemi. Ma anche prescin-
+                     <br>
+                     dendo da questo, anche volendo restringere molto, anzi im-
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag6">Pagina 6:</h2>
+         <div id="img6">
+            <div class="container">
+               <div class="box"><a href="./pages/img6.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img6.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Bibliografia1" style="left:17px;&#xA;                top:67px;&#xA;&#xA;                width:394px;&#xA;&#xA;                height:84px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo3_Bibliografia1" style="left:19px;&#xA;                top:151px;&#xA;&#xA;                width:392px;&#xA;&#xA;                height:424px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <div class="paragrafo" id="">
+                     <br>
+                     piccolire la questione, o come è che <a class="persName" href="https://it.wikipedia.org/wiki/Lorenzo_de%27_Medici" target="_blank">Lorenzo <span class="epithet">il Magnifico</span>
+                        </a>
+                     <br>
+                     e il <a class="persName" href="https://it.wikipedia.org/wiki/Agnolo_Poliziano" target="_blank">Poliziano</a> studiavano ed imitavano codesti canti? Che
+                     <br>
+                     anch'essi fossero malati di germanismo? Resta la <span class="citazione">« mito-
+                        <br>
+                        logia indiana.»</span> Ma per essa noi non spenderemo una sola
+                     <br>
+                     parola.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo3_Bibliografia1">
+                     <br>
+                     Quando uno ha la disgrazia di voler disconoscere que-
+                     <br>
+                     sto che è fra i più belli, più ricchi, più fecondi rami di
+                     <br>
+                     studio del nostro tempo, non c’è che da compiangerlo. Ma,
+                     <br>
+                     pur compiangendolo, ammonirlo che il galateo letterario di
+                     <br>
+                     tutti i secoli insegna che si deve parlare solamente delle
+                     <br>
+                     cose che si sanno, e delle altre tacere. Ora noi siamo quasi
+                     <br>
+                     sicuri che il signor <a class="persName" href="https://it.wikipedia.org/wiki/Demetrio_Livaditi" target="_blank">Lidivati</a> non conosce nè la lingua san-
+                     <br>
+                     scrita, nè la lingua tedesca, e non intendiamo quindi come
+                     <br>
+                     faccia a disprezzare la mitologia indiana e la letteratura
+                     <br>
+                     germanica. Egli ironicamente insegna al lettore di farsi
+                     <br>
+                     <span class="citazione">« tedesco nel pensare, tedesco nello scrivere, e di mostrarsi
+                        <br>
+                        sistematicamente fastidito di tutto ciò che è italiano. »</span> Noi,
+                     <br>
+                     senza ironia, diremo a lui ch’egli non sa quello che sia il
+                     <br>
+                     pensiero tedesco, ch'egli non conosce i progressi che hanno
+                     <br>
+                     fatto gli studi da trenta anni a questa parte; e gli diremo
+                     <br>
+                     ancora che, per essere italiano, bisogna cominciare da sa-
+                     <br>
+                     pere un po’ meglio la propria lingua. Che verbi sono fon-
+                     <br>
+                     damentarsi e complessionarsi? Li ha forse trovati il signor
+                     <br>
+                     <a class="persName" href="https://it.wikipedia.org/wiki/Demetrio_Livaditi" target="_blank">Lidivati</a> in qualche scrittore dell’aurco trecento? Che cosa
+                     <br>
+                     vuol dire elementandosi? Che senso ha questo periodo:
+                     <br>
+                     <span class="citazione">« Ora che un novissimo sole illustra la nostra mente,lo
+                        <br>
+                        immaturo di essa è giocondato e nutrito da pensamenti....
+                        <br>
+                        che i nostri maggiori non avrebbero mai neanche veduto
+                        <br>
+                        in sogno? »</span> Che cosa significa avvirtutate? Dissopra va
+                     <br>
+                     scritto con due ss o con una s sola? In un galateo letterario
+                     <br>
+                     queste si potrebbero davvero chiamare sgarbataggini.
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag7">Pagina 7:</h2>
+         <div id="img7">
+            <div class="container">
+               <div class="box"><a href="./pages/img7.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img7.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo1_Bibliografia2" style="left:431px;&#xA;                top:821px;&#xA;&#xA;                width:386px;&#xA;&#xA;                height:67px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Bibliografia2" style="left:431px;&#xA;                top:889px;&#xA;&#xA;                width:384px;&#xA;&#xA;                height:213px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo3_Bibliografia2" style="left:430px;&#xA;                top:1103px;&#xA;&#xA;                width:389px;&#xA;&#xA;                height:64px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <h2 class="titolo center">BIBLIOGRAFIA</h2>
+                  <div class="paragrafo" id="Paragrafo1_Bibliografia2">
+                     
+                     <br>
+                     <a class="persName" href="https://it.wikipedia.org/wiki/Ida_Baccini" target="_blank">I. Baccini</a>. 
+                     <span class="opere">Tavole e Cose vere dichiarate da una mamma ai</span>
+                     
+                     <br>
+                     suoi figliuoli. —
+                     <a class="placeName" href="https://www.geonames.org/3176959" target="_blank">Firenze</a>,
+                     <span class="orgName">F. Paggi</span>,
+                     <span class="date">1878</span>.
+                     
+                     <br>
+                     —<span class="opere">I Piccoli Viaggiatori. Viaggio nella China.</span> —
+                     
+                     <br>
+                     <a class="placeName" href="https://www.geonames.org/3176959" target="_blank">Firenze</a>,
+                     <span class="orgName">F. Paggi</span>,
+                     <span class="date">1878</span>.
+                     
+                     </div>
+                  <div class="paragrafo" id="Paragrafo2_Bibliografia2">
+                     <br>
+                     Ambedue queste operette fanno parte della <span class="orgName">Biblioteca
+                        <br>
+                        scolastica</span> che l’editore loro ha cominciato a pubblicare già
+                     <br>
+                     da più anni, iniziandola con la ristampa dei lavori già ce-
+                     <br>
+                     lebri del <a class="persName" href="https://it.wikipedia.org/wiki/Pietro_Thouar" target="_blank">Thouar</a> e del <span class="persName">Trenta</span>. Nella prima le <span class="opere">Favole</span> sono
+                     <br>
+                     scelte quasi sempre con molto discernimento e gusto tra
+                     <br>
+                     le migliori che abbia la nostra letteratura, la quale di buone
+                     <br>
+                     davvero e alla portata dell’intelligenza dei bambini disgra-
+                     <br>
+                     ziatamente ne ha poche. Le <span class="opere">Cose vere</span> sono invece brevi
+                     <br>
+                     raccontini intercalati alle favole che ne illustrano il senso
+                     <br>
+                     e dove occorre ne correggono la morale. E alcuni di questi
+                     <br>
+                     raccontini, scritti tutti con bel garbo e in ottima lingua,
+                     <br>
+                     hanno così nel concetto che nella forma tanta ingenuità,
+                     <br>
+                     semplicità e grazia da parere quasi piccoli lavori d’arte.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo3_Bibliografia2">
+                     <br>
+                     Il libriccino si potrebbe dire perfetto se a tutto il resto
+                     <br>
+                     corrispondessero le noterelle che l’A. ha apposto a ogni
+                     <br>
+                     favola per chiarire il significato delle parole di uso meno
+                     <br>
+                     comune e dei passi meno facili. Ma qui la signora <a class="persName" href="https://it.wikipedia.org/wiki/Ida_Baccini" target="_blank">Baccini</a>
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag8">Pagina 8:</h2>
+         <div id="img8">
+            <div class="container">
+               <div class="box"><a href="./pages/img8.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img8.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo3_Bibliografia2" style="left:50px;&#xA;                top:93px;&#xA;&#xA;                width:384px;&#xA;&#xA;                height:191px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo4_Bibliografia2" style="left:50px;&#xA;                top:286px;&#xA;&#xA;                width:385px;&#xA;&#xA;                height:416px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo5_Bibliografia2" style="left:51px;&#xA;                top:704px;&#xA;&#xA;                width:380px;&#xA;&#xA;                height:147px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <div class="paragrafo" id="">
+                     <br>
+                     non è stata sempre così esatta come avrebbe dovuto e fa-
+                     <br>
+                     cilmente potuto. Citeremo un esempio solo. Alla voce sirena
+                     <br>
+                     la spiegazione dice mostro favoloso degli antichi, e sta bene;
+                     <br>
+                     ma aggiunge poi a maniera di commento: del resto non è
+                     <br>
+                     altro che la foca o vitello marino (pag. 17). Ora può darsi
+                     <br>
+                     che dalla foca sia venuta forse la prima spinta alla fantasia
+                     <br>
+                     dei greci per immaginare poi la sirena; ma fare della sirena
+                     <br>
+                     e della foca una cosa sola ci pare davvero un po’ troppo.
+                     <br>
+                     E questo non è l'unico errore. A pag. 4 compare è spiegato
+                     <br>
+                     per compagno del padre, e a pag. 34 si dà alla voce popolo
+                     <br>
+                     il senso di moltitudine dove nella favola del <a class="persName" href="https://it.wikipedia.org/wiki/Lorenzo_Pignotti" target="_blank">Pignotti</a> ha
+                     <br>
+                     manifestamente quello di stirpe, specie o generazione. 
+                     </div>
+                  <div class="paragrafo" id="Paragrafo4_Bibliografia2">
+                     <br>
+                     Ma sono tutte piccole inesattezze in confronto a quelle
+                     <br>
+                     che s’incontrano nella seconda operetta. Meglio che viaggio
+                     <br>
+                     nella <a class="placeName" href="https://it.wikipedia.org/wiki/Cina" target="_blank">China</a>, si poteva chiamare viaggio alla <a class="placeName" href="https://it.wikipedia.org/wiki/Cina" target="_blank">China</a>, perchè
+                     <br>
+                     il libro ha 170 pagine in tutto, e 68 soltanto sono dedicate
+                     <br>
+                     al paese che gli dà il titolo; il quale è descritto piuttosto
+                     <br>
+                     nelle sue singolarità e stranezze che in quello che ha di
+                     <br>
+                     peculiare e veramente notevole. Ma il male maggiore sono
+                     <br>
+                     le notizie sbagliate che frequentemente vi si ritrovano. I pic-
+                     <br>
+                     coli viaggiatori partono da <a class="placeName" href="https://www.geonames.org/3176959" target="_blank">Firenze</a> non si sa bene quando,
+                     <br>
+                     ma certo dopo il <span class="date">1866</span>, poiché leggono a <a class="placeName" href="https://it.wikipedia.org/wiki/Livorno" target="_blank">Livorno</a> la la-
+                     <br>
+                     pide che ricorda la battaglia di <a class="placeName" href="https://it.wikipedia.org/wiki/Lissa_(isola)" target="_blank">Lissa</a> e l’eroica morte di
+                     <br>
+                     <a class="persName" href="https://it.wikipedia.org/wiki/Alfredo_Cappellini" target="_blank">Alfredo Cappellini</a>. Se non che arrivati a <a class="placeName" href="https://it.wikipedia.org/wiki/Messina" target="_blank">Messina</a> si tro-
+                     <br>
+                     vano le strade coi nomi che avevano prima del <span class="date">1860</span>. Na-
+                     <br>
+                     vigano in un grosso legno a vapore ed hanno una continua
+                     <br>
+                     paura dei pesci cani, impotenti a rovesciare anche una sem-
+                     <br>
+                     plice barca. A <a class="placeName" href="https://it.wikipedia.org/wiki/Malta" target="_blank">Malta</a> imparano che il cavaliere francese
+                     <br>
+                     <span class="persName">Giovanni de la Valette</span>, difendendo l’isola contro i turchi,
+                     <br>
+                     difese la sua dolce terra natale. Più innanzi un signore, con
+                     <br>
+                     con cui viaggiano, insegna loro che la pesca del corallo si
+                     <br>
+                     fa ordinariamente in <a class="placeName" href="https://it.wikipedia.org/wiki/Sicilia" target="_blank">Sicilia</a>, in <a class="placeName" href="S_CO" target="_blank">Corsica</a> e nella <a class="placeName" href="https://it.wikipedia.org/wiki/Catalogna" target="_blank">Catalogna</a>, e
+                     <br>
+                     via di questo andare. Le navi corazzate non sono altro che
+                     <br>
+                     navi armate; e le granate nel secolo XIX restano sempre
+                     <br>
+                     quel che erano nel XVII piccole bombe di fuoco da tirarsi
+                     <br>
+                     <span class="sic">colle</span><span class="corr">con le</span> mani! Forse riguardo alle granate l’A. non avrà osato
+                     <br>
+                     scostarsi troppo dalla definizione che ne dà il Dizionario
+                     <br>
+                     della Lingua Parlata di <a class="persName" href="https://it.wikipedia.org/wiki/Giuseppe_Rigutini" target="_blank">Rigutini</a> e <a class="persName" href="https://it.wikipedia.org/wiki/Pietro_Fanfani" target="_blank">Fanfani</a>.
+                     </div>
+                  <div class="paragrafo" id="Paragrafo5_Bibliografia2">
+                     <br>
+                     Evidentemente la signora <a class="persName" href="https://it.wikipedia.org/wiki/Ida_Baccini" target="_blank">Baccini</a> ha scritto il suo libro
+                     <br>
+                     senza una sufficente preparazione di letture e di studi.
+                     <br>
+                     Se invece di raccontare ai fanciulli delle scuole un viaggio
+                     <br>
+                     per terre e mari che non ha mai veduto, avesse parlato
+                     <br>
+                     loro di cose che conosce da vicino e delle quali ha scienza
+                     <br>
+                     e esperienza, ci avrebbe dato un volumetto da stare a pari
+                     <br>
+                     a quelle belle <span class="opere">Memorie di un Pulcino</span> che ha pubblicato tre
+                     <br>
+                     anni sono, con plauso generale.
+                     <br>
+                     Speriamo che lo farà un’altra volta.
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+         <h2 id="Pag9">Pagina 9:</h2>
+         <div id="img9">
+            <div class="container">
+               <div class="box"><a href="./pages/img9.png" target="_blank">
+                     <div class="facsimile-wrapper"><img src="./pages/img9.png" class="facsimile"><div class="overlay">
+                           <div class="zone-overlay" data-corresp="#Paragrafo1_Notizie" style="left:449px;&#xA;                top:901px;&#xA;&#xA;                width:377px;&#xA;&#xA;                height:48px;&#xA;            "></div>
+                           <div class="zone-overlay" data-corresp="#Paragrafo2_Notizie" style="left:449px;&#xA;                top:946px;&#xA;&#xA;                width:370px;&#xA;&#xA;                height:136px;&#xA;            "></div>
+                        </div>
+                     </div></a></div>
+               <div class="boxtext">
+                  <h2 class="titolo center">NOTIZIE</h2>
+                  <div class="paragrafo" id="Paragrafo1_Notizie">
+                     <br>
+                     — Viene annunziata la morte del paesista francese <a class="persName" href="https://fr.wikipedia.org/wiki/Gaspard-Jean_Lacroix" target="_blank">Gaspard-Jean
+                        <br>
+                        Lacroix</a>, all’ età di ottacinque anni. Nacque a <a class="placeName" href="https://it.wikipedia.org/wiki/Torino" target="_blank">Torino</a> ed era discepolo
+                     <br>
+                     di <a class="persName" href="https://it.wikipedia.org/wiki/Jean-Baptiste_Camille_Corot" target="_blank">Corot</a>. 
+                     <br>
+                     (Academy)
+                     </div>
+                  <div class="paragrafo" id="Paragrafo2_Notizie">
+                     <br>
+                     — La <span class="orgName">tipografia Salmin</span> di <a class="placeName" href="https://it.wikipedia.org/wiki/Padova" target="_blank">Padova</a> ha mandato alla <a class="orgName" href="https://it.wikipedia.org/wiki/Esposizione_universale" target="_blank">Esposizione uni-
+                        <br>
+                        versale</a>un lavoro singolarissimo ed unico nel suo genere. È la <span class="opere">Divina
+                        <br>
+                        Commedia</span> stampata nel 1878, in un volumetto in 128°, di 500 pagine,
+                     <br>
+                     alto 5 centimetri o largo 3 e mezzo. Per leggere un verso del poema
+                     <br>
+                     non bastano gli occhiali, ma occorro una buona lente, lo che s’intendo
+                     <br>
+                     agevolmente pensando che i 14,233 versi della cantica stanno in due
+                     <br>
+                     fogli di carta da stampa, divisi in sedici parti. I nomi di <a class="persName" href="https://search.worldcat.org/it/search?q=au=%22Busato%2C%20Luigi%22" target="_blank">Luigi Busato</a>
+                     <br>
+                     correttore e di <a class="persName" href="https://search.worldcat.org/it/search?q=au=%22Geche%2C%20Giuseppe%22" target="_blank">Giuseppe Geche</a> compositore furono stampati sul fronte-
+                     <br>
+                     spizio; uno di essi a cagione di questo lavoro ha una malattia di occhi.
+                     </div>
+                  <div class="paragrafo" id="Crediti_Notizie">
+                     
+                     <hr class="milestone-rule">
+                     <br>
+                     <a class="persName" href="https://www.treccani.it/enciclopedia/leopoldo-franchetti_%28Dizionario-Biografico%29/" target="_blank">LEOPOLDO FRANCHETTI</a> | 
+                     <a class="persName" href="https://www.treccani.it/enciclopedia/sonnino-sidney-costantino-barone/" target="_blank">SIDNEY SONNINO</a>, 
+                     Proprietari Direttori.
+                     <br>
+                     
+                     <hr class="milestone-rule">
+                     <span class="persName">PIETRO PAMPALONI</span>, 
+                     Gerente Responsabile.
+                     
+                     <hr class="milestone-rule">
+                     <br>
+                     <a class="placeName" href="https://it.wikipedia.org/wiki/Roma" target="_blank">ROMA</a>,<span class="date">1878</span>. — 
+                     <a class="orgName" href="https://it.wikipedia.org/wiki/Casa_Editrice_Barb%C3%A8ra" target="_blank">Tipografia Barbera</a>.
+                     <br>
+                     </div>
+               </div>
+               <hr>
+            </div>
+         </div>
+      </div>
+      <div id="about">
+         <footer>
+            <h1>INFORMAZIONI RIGUARDO IL PROGETTO:</h1>
+            <div class="container">
+               <div class="box">
+                  <h2>Informazioni dell'Edizione:</h2>Edizione digitale - <span class="date">Luglio 2025</span>
+                  Coordinatore:<span class="persName">Angelo Mario Del Grosso</span></div>
+               <div class="box"><img src="https://apre.it/wp-content/uploads/2021/01/logo_uni-pisa.png" alt="Logo Università di Pisa" style="width:300px; float: center;"></div>
+               <div class="box">
+                  <h2>Informazioni sulla Pubblicazione:</h2><span class="casaeditrice">Università di Pisa</span><span class="placeName">Pisa</span><span class="date">2025</span><p>Contenuto ad accesso libero</p>
+               </div>
+            </div>
+            <p style="text-align:center">
+               Repository <a href="https://github.com/LPugliesi/CodificaRassegnasettimanaleLP">GitHub</a></p>
+         </footer>
+      </div>
+   </body>
+</html>

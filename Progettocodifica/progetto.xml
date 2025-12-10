@@ -1,0 +1,1657 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="codifica.xsl"?>
+<!DOCTYPE TEI SYSTEM "tei_all.dtd">
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader xml:lang="it">
+
+    <fileDesc>
+      <titleStmt>
+        <title level="j" type="main">La Rassegna Settimanale</title>
+        <title level="j" type="sub">di politica, scienze, lettere ed arti</title>
+
+        <respStmt>
+          <resp>Fondatori:</resp>
+          <persName ref="#P_LF">Leopoldo Franchetti</persName>
+          <persName ref="#P_SS">Sydney Sonnino</persName>
+        </respStmt>
+
+      </titleStmt>
+
+      <editionStmt>
+        <edition>Edizione digitale - <date when="2025-07">Luglio 2025</date>
+        </edition>
+        <respStmt>
+          <resp>Coordinatore:</resp>
+          <persName xml:id="P_AMDG">Angelo Mario Del Grosso</persName>
+        </respStmt>
+      </editionStmt>
+
+      <extent>
+        <measure type="pages">9</measure>
+        <measure type="words">5012 ca</measure>
+      </extent>
+
+      <publicationStmt>
+        <publisher>Università di Pisa</publisher>
+        <pubPlace>Pisa</pubPlace>
+        <date when="2025">2025</date>
+        <availability status="free">
+          <p>Contenuto ad accesso libero</p>
+        </availability>
+      </publicationStmt>
+
+      <seriesStmt>
+        <title xml:id="title">La Rassegna Settimanale di Politica, Scienze , Lettere ed Arti</title>
+        <respStmt>
+          <resp>Codifica del testo a cura di:</resp>
+          <persName xml:id="P_FF">Francesco Fialdini</persName>
+        </respStmt>
+        <biblScope unit="volume">1</biblScope>
+        <biblScope unit="chapter">4, 25</biblScope>
+        <biblScope unit="volume">2</biblScope>
+        <biblScope unit="chapter">14, 19</biblScope>
+      </seriesStmt>
+
+      <notesStmt>
+        <note>Le liste strutturate di persone, luoghi e organizzazioni sono riportate nel <gi>profileDesc</gi> secondo le linee guida TEI.</note>
+      </notesStmt>
+
+      <sourceDesc>
+        <biblStruct xml:lang="it">
+          <monogr>
+            <title level="j" type="main">La Rassegna Settimanale</title>
+            <title level="j" type="sub">di politica, scienze, lettere ed arti</title>
+            <imprint>
+              <pubPlace ref="#S_RO">Roma</pubPlace>
+              <publisher corresp="https://it.wikipedia.org/wiki/Barbera_(casa_editrice)">Casa Editrice Barbera</publisher>
+              <date when="1878">1878</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+
+        <msDesc>
+          <msIdentifier>
+            <country>Italia</country>
+            <settlement>Roma</settlement>
+            <repository>Rassegna Settimanale</repository>
+          </msIdentifier>
+
+          <physDesc>
+            <objectDesc>
+              <supportDesc material="Paper">
+                <support>Fogli di carta</support>
+                <condition>Le pagine sono facilmente leggibili nonostante i minimi segni del tempo, rappresentati da piccole macchie nere e qualche accenno di deteriorazione.
+                </condition>
+              </supportDesc>
+              <layoutDesc>
+                <layout>Le pagine si presentano divise in due colonne rendendo la lettura scorrevvole.</layout>
+              </layoutDesc>
+            </objectDesc>
+          </physDesc>
+        </msDesc>
+      </sourceDesc>
+
+    </fileDesc>
+
+
+
+
+   
+    <!-- E N C O D I N G   D E S C -->
+    
+    <encodingDesc>
+      <projectDesc>
+        <p>Sono state effettuate le codifiche di cinque sezioni della Rassegna settimanale.</p>
+
+        <p>Gli articoli selezionati sono:
+          <list>
+            <item>
+              <title level="a" type="main">Una questione sociale a Carrara</title>
+            </item>
+            <item>
+              <title level="a" type="main">Lettere militari, delle presenti condizioni dei capitani di fanteria</title>
+            </item>
+            <item>
+              <title level="a" type="main">Bibliografia</title>
+            </item>
+            <item>
+              <title level="a" type="main">Bibliografia</title>
+            </item>
+            <item>
+              <title level="a" type="main">Notizie</title>
+            </item>
+          </list>
+          </p>
+      </projectDesc>
+    </encodingDesc>
+
+
+
+
+    <!-- P R O F I L E   D E S C -->
+     
+
+    <profileDesc>
+
+      <particDesc>
+
+        <!-- PERSONE-->
+        
+        <!-- QUESTIONE CARRARA -->
+        <listPerson type="QuestioneCarrara">
+
+          <person xml:id="P_AG" corresp="https://www.treccani.it/enciclopedia/agostino-bertani_(Dizionario-Biografico)/">
+            <persName>Agostino Bertani</persName>
+          </person>
+
+          <person xml:id="P_MM" corresp="https://it.wikipedia.org/wiki/Marco_Minghetti">
+            <persName>Marco Minghetti</persName>
+          </person>
+
+          <person xml:id="P_PP">
+            <persName>Pietro Pampaloni</persName>
+          </person>
+        </listPerson>
+
+
+
+        <!-- NOTIZIE VOLUME 2 FASCICOLO 19 -->
+        <listPerson type="Notizie2-19">
+
+          <person xml:id="P_GJL" corresp="https://fr.wikipedia.org/wiki/Gaspard-Jean_Lacroix">
+            <persName>Gaspard-Jean Lacroix</persName>
+          </person>
+
+          <person xml:id="P_JBCC" corresp="https://it.wikipedia.org/wiki/Jean-Baptiste_Camille_Corot">
+            <persName>Jean-Baptiste Camille Corot</persName>
+          </person>
+
+          <person xml:id="P_LB" corresp="https://search.worldcat.org/it/search?q=au=%22Busato%2C%20Luigi%22">
+            <persName>Luigi Busato</persName>
+          </person>
+
+          <person xml:id="P_GG" corresp="https://search.worldcat.org/it/search?q=au=%22Geche%2C%20Giuseppe%22">
+            <persName>Giuseppe Geche</persName>
+          </person>
+
+          <person xml:id="P_LF" corresp="https://www.treccani.it/enciclopedia/leopoldo-franchetti_%28Dizionario-Biografico%29/">
+            <persName>Leopoldo Franchetti</persName>
+          </person>
+
+          <person xml:id="P_SS" corresp="https://www.treccani.it/enciclopedia/sonnino-sidney-costantino-barone/">
+            <persName>Sydney Sonnino</persName>
+          </person>
+
+        </listPerson>
+
+
+
+        <!-- BIBLIOGRAFIA VOL.1 FASC.4 -->
+        <listPerson type="Bibliografia1-4">
+
+          <person xml:id="P_DL" corresp="https://it.wikipedia.org/wiki/Demetrio_Livaditi">
+            <persName>Demetrio Livaditi</persName>
+          </person>
+
+          <person xml:id="P_M">
+            <persName>Muratori</persName>
+          </person>
+
+          <person xml:id="P_LDM" corresp="https://it.wikipedia.org/wiki/Lorenzo_de%27_Medici">
+            <persName>Lorenzo il Magnifico</persName>
+          </person>
+
+          <person xml:id="P_AP" corresp="https://it.wikipedia.org/wiki/Agnolo_Poliziano">
+            <persName>Agnolo Poliziano</persName>
+          </person>
+        </listPerson>
+
+
+
+
+        <!-- BIBLIOGRAFIA VOL.1 FASC.25 -->
+        <listPerson type="Bibliografia1-25">
+
+          <person xml:id="P_IB" corresp="https://it.wikipedia.org/wiki/Ida_Baccini">
+            <persName>Ida Baccini</persName>
+          </person>
+
+          <person xml:id="P_FP" corresp="https://teche.museogalileo.it/caverni/index.php/it/biografie/33-felice-paggi-1822-1895">
+            <persName>Felice Paggi</persName>
+          </person>
+
+          <person xml:id="P_PT" corresp="https://it.wikipedia.org/wiki/Pietro_Thouar">
+            <persName>Pietro Thouar</persName>
+          </person>
+
+          <person xml:id="P_TRT">
+            <persName>Trenta</persName>
+          </person>
+
+          <person xml:id="P_LP" corresp="https://it.wikipedia.org/wiki/Lorenzo_Pignotti">
+            <persName>Lorenzo Pignotti</persName>
+          </person>
+
+          <person xml:id="P_AC" corresp="https://it.wikipedia.org/wiki/Alfredo_Cappellini">
+            <persName>Alfredo Cappellini</persName>
+          </person>
+
+          <person xml:id="P_GDLV" corresp="https://it.wikipedia.org/wiki/Jean_de_la_Valette">
+            <persName>Giovanni de la Valette</persName>
+          </person>
+
+          <person xml:id="P_GR" corresp="https://it.wikipedia.org/wiki/Giuseppe_Rigutini">
+            <persName>Giuseppe Rigutini</persName>
+          </person>
+
+          <person xml:id="P_PF" corresp="https://it.wikipedia.org/wiki/Pietro_Fanfani">
+            <persName>Pietro Fanfani</persName>
+          </person>
+        </listPerson>
+
+
+
+
+
+        <!-- ORGANIZZAZIONI -->
+
+        <!-- QUESTIONE CARRARA -->
+        <listOrg type="QuestioneCarrara">
+          <org xml:id="O_INT">
+            <orgName>Internazionale</orgName>
+          </org>
+          <org xml:id="O_COM" corresp="https://it.wikipedia.org/wiki/Comune_(ordinamento_italiano)">
+            <orgName>Comune</orgName>
+          </org>
+          <org xml:id="O_GOV" corresp="https://it.wikipedia.org/wiki/Governo">
+            <orgName>Governo</orgName>
+          </org>
+          <org xml:id="O_CAR" corresp="https://it.wikipedia.org/wiki/Arma_dei_Carabinieri">
+            <orgName>Carabinieri</orgName>
+          </org>
+          <org xml:id="O_QUEST" corresp="https://it.wikipedia.org/wiki/Questura">
+            <orgName>Questura</orgName>
+          </org>
+        </listOrg>
+
+        <!-- LETTERE MILITARI -->
+        <listOrg type="LettereMilitari">
+          <org xml:id="O_STAT" corresp="https://it.wikipedia.org/wiki/Stato">
+            <orgName>Stato</orgName>
+          </org>
+          <org xml:id="O_FAN" corresp="https://it.wikipedia.org/wiki/Fanteria">
+            <orgName>Fanteria</orgName>
+          </org>
+          <org xml:id="O_ES" corresp="https://it.wikipedia.org/wiki/Esercito">
+            <orgName>Esercito</orgName>
+          </org>
+          <org xml:id="O_MIN" corresp="https://it.wikipedia.org/wiki/Ministero_statale">
+            <orgName>Ministero</orgName>
+          </org>
+          <org xml:id="O_PARLM" corresp="https://it.wikipedia.org/wiki/Parlamento">
+            <orgName>Parlamento</orgName>
+          </org>
+        </listOrg>
+
+        <!-- NOTIZIE VOLUME 2 FASC.19 -->
+        <listOrg type="Notizie2-19">
+          <org xml:id="O_TS">
+            <orgName>Tipografia Salmin</orgName>
+          </org>
+          <org xml:id="O_EXPO" corresp="https://it.wikipedia.org/wiki/Esposizione_universale">
+            <orgName>Esposizione Universale</orgName>
+          </org>
+          <org xml:id="O_TBA" corresp="https://it.wikipedia.org/wiki/Casa_Editrice_Barb%C3%A8ra">
+            <orgName>Tipografia Barbera</orgName>
+          </org>
+        </listOrg>
+
+        <!-- BIBLIOGRAFIA VOL.1 FASC.4 -->
+        <listOrg type="Bibliografia1-4">
+          <org xml:id="O_BS">
+            <orgName>Biblioteca Scolastica</orgName>
+          </org>
+        </listOrg>
+
+      </particDesc>
+
+
+
+
+
+      <!-- LUOGHI -->
+      <settingDesc>
+
+        <!-- QUESTIONE CARRARA -->
+        <listPlace type="QuestioneCarrara">
+
+          <place xml:id="S_IT" corresp="https://it.wikipedia.org/wiki/Italia">
+            <placeName>Italia</placeName>
+          </place>
+
+          <place xml:id="S_R" corresp="https://it.wikipedia.org/wiki/Romagna">
+            <placeName>Romagna</placeName>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_T" corresp="https://www.geonames.org/3165361">
+            <placeName>Toscana</placeName>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_C" corresp="https://www.geonames.org/3181928">
+            <placeName>Carrara</placeName>
+            <region>Toscana</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_MDC" corresp="https://www.geonames.org/3174504">
+            <placeName>Marina di Carrara</placeName>
+            <region>Toscana</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_A" corresp="https://it.wikipedia.org/wiki/Avenza">
+            <placeName>Avenza</placeName>
+            <region>Toscana</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_LS" corresp="https://www.geonames.org/3176219">
+            <placeName>La Spezia</placeName>
+            <region>Liguria</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_F" corresp="https://www.geonames.org/3176959">
+            <placeName>Firenze</placeName>
+            <region>Toscana</region>
+            <country>Italia</country>
+          </place>
+        </listPlace>
+
+
+
+
+        <!-- LETTERE MILITARI -->
+        <listPlace type="LettereMilitari">
+
+          <place xml:id="S_E" corresp="https://it.wikipedia.org/wiki/Europa">
+            <placeName>Europa</placeName>
+          </place>
+
+          <place xml:id="S_P" corresp="https://it.wikipedia.org/wiki/Prussia">
+            <placeName>Prussia</placeName>
+          </place>
+        </listPlace>
+
+
+
+
+        <!-- NOTIZIE VOL.2 FASC.19 -->
+        <listPlace type="Notizie2-19">
+
+          <place xml:id="S_TO" corresp="https://it.wikipedia.org/wiki/Torino">
+            <placeName>Torino</placeName>
+            <region>Piemonte</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_PD" corresp="https://it.wikipedia.org/wiki/Padova">
+            <placeName>Padova</placeName>
+            <region>Veneto</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_RO" corresp="https://it.wikipedia.org/wiki/Roma">
+            <placeName>Roma</placeName>
+            <region>Lazio</region>
+            <country>Italia</country>
+          </place>
+        </listPlace>
+
+
+
+
+
+        <!-- BIBLIOGRAFIA VOL.1 FASC.4 -->
+        <listPlace type="Bibliografia1-4">
+
+          <place xml:id="S_M" corresp="https://it.wikipedia.org/wiki/Milano">
+            <placeName>Milano</placeName>
+            <region>Lombardia</region>
+            <country>Italia</country>
+          </place>
+        </listPlace>
+
+
+
+
+        <!-- BIBLIOGRAFIA VOL.1 FASC.25 -->
+        <listPlace type="Bibliografia1-25">
+
+          <place xml:id="S_CI" corresp="https://it.wikipedia.org/wiki/Cina">
+            <placeName>Cina</placeName>
+          </place>
+
+          <place xml:id="S_L" corresp="https://it.wikipedia.org/wiki/Livorno">
+            <placeName>Livorno</placeName>
+            <region>Toscana</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_LI" corresp="https://it.wikipedia.org/wiki/Lissa_(isola)">
+            <placeName>Lissa</placeName>
+            <country>Croazia</country>
+          </place>
+
+          <place xml:id="S_ME" corresp="https://it.wikipedia.org/wiki/Messina">
+            <placeName>Messina</placeName>
+            <region>Sicilia</region>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_MA" corresp="https://it.wikipedia.org/wiki/Malta">
+            <placeName>Malta</placeName>
+          </place>
+
+          <place xml:id="S_SI" corresp="https://it.wikipedia.org/wiki/Sicilia">
+            <placeName>Sicilia</placeName>
+            <country>Italia</country>
+          </place>
+
+          <place xml:id="S_CO" corresp="https://it.wikipedia.org/wiki/Corsica">
+            <placeName>Corsica</placeName>
+            <country>Francia</country>
+          </place>
+
+          <place xml:id="S_CA" corresp="https://it.wikipedia.org/wiki/Catalogna">
+            <placeName>Catalogna</placeName>
+            <country>Spagna</country>
+          </place>
+
+          <place xml:id="S_S" corresp="https://www.geonames.org/253394">
+            <placeName>Sparta</placeName>
+            <country>Grecia</country>
+          </place>
+        </listPlace>
+
+      </settingDesc>
+
+
+
+      <!-- LANGUAGE + TEXT TYPE -->
+
+      <langUsage>
+        <language ident="it">Italiano</language>
+      </langUsage>
+
+      <textDesc>
+        <channel mode="w">journal</channel>
+        <constitution type="single"/>
+        <derivation type="original"/>
+        <domain type="multi">politics science literature art</domain>
+        <factuality type="fact"/>
+        <interaction type="none"/>
+        <preparedness type="prepared"/>
+        <purpose type="inform" degree="high"/>
+        <purpose type="entertain" degree="medium"/>
+      </textDesc>
+
+    </profileDesc>
+
+  </teiHeader>
+
+  <!-- FACSSIMILE -->
+  <facsimile>
+    <surface xml:id="imgr1">
+
+      <graphic url='./pages/img1.png' width='859.4px' height='1237.4px' />
+      <zone ulx="44" uly="226" lrx="420" lry="904" corresp="#Paragrafo1_Una_questione_sociale_a_Carrara"/>
+      <zone ulx="45" uly="911" lrx="427" lry="1197" corresp="#Paragrafo2_Una_questione_sociale_a_Carrara"/>
+      <zone ulx="431" uly="215" lrx="812" lry="405" corresp="#Paragrafo2_Una_questione_sociale_a_Carrara"/>
+      <zone ulx="430" uly="406" lrx="811" lry="990" corresp="#Paragrafo3_Una_questione_sociale_a_Carrara"/>
+      <zone ulx="431" uly="993" lrx="807" lry="1196" corresp="#Paragrafo4_Una_questione_sociale_a_Carrara"/>
+    </surface>
+
+
+    <surface xml:id="imgr2">
+
+      <graphic url='./pages/img2.png' width='859.4px' height='1237.4px'/>
+      <zone ulx="87" uly="97" lrx="469" lry="220" corresp="#Paragrafo4_Una_questione_sociale_a_Carrara"/>
+      <zone ulx="87" uly="222" lrx="470" lry="328" corresp="#Paragrafo5_Una_questione_sociale_a_Carrara"/>
+    </surface>
+
+    <surface xml:id="imgr3">
+
+      <graphic url='./pages/img3.png' width='859.4px' height='1237.4px' />
+      <zone ulx="60" uly="424" lrx="434" lry="531" corresp="#Paragrafo1_Lettere_militari"/>
+      <zone ulx="61" uly="534" lrx="429" lry="624" corresp="#Paragrafo2_Lettere_militari"/>
+      <zone ulx="63" uly="630" lrx="439" lry="976" corresp="#Paragrafo3_Lettere_militari"/>
+      <zone ulx="66" uly="977" lrx="442" lry="1135" corresp="#Paragrafo4_Lettere_militari"/>
+      <zone ulx="441" uly="81" lrx="819" lry="108" corresp="#Paragrafo4_Lettere_militari"/>
+      <zone ulx="441" uly="107" lrx="817" lry="249" corresp="#Paragrafo5_Lettere_militari"/>
+      <zone ulx="441" uly="249" lrx="813" lry="595" corresp="#Paragrafo6_Lettere_militari"/>
+      <zone ulx="441" uly="594" lrx="816" lry="758" corresp="#Paragrafo7_Lettere_militari"/>
+      <zone ulx="441" uly="756" lrx="819" lry="1053" corresp="#Paragrafo8_Lettere_militari"/>
+      <zone ulx="443" uly="1054" lrx="821" lry="1139" corresp="#Paragrafo9_Lettere_militari"/>
+    </surface>
+
+    <surface xml:id="imgr4">
+      <graphic url='./pages/img4.png' width='859.4px' height='1237.4px'/>
+      <zone ulx="54" uly="88" lrx="435" lry="261" corresp="#Paragrafo9_Lettere_militari"/>
+      <zone ulx="55" uly="261" lrx="431" lry="435" corresp="#Paragrafo10_Lettere_militari"/>
+      <zone ulx="55" uly="434" lrx="434" lry="593" corresp="#Paragrafo11_Lettere_militari"/>
+      <zone ulx="56" uly="594" lrx="435" lry="689" corresp="#Paragrafo12_Lettere_militari"/>
+      <zone ulx="55" uly="689" lrx="439" lry="828" corresp="#Paragrafo13_Lettere_militari"/>
+
+    </surface>
+
+    <surface xml:id="imgr5">
+      <graphic url='./pages/img5.png' width='859.4px' height='1237.4px'/>
+      <zone ulx="451" uly="594" lrx="848" lry="778" corresp="#Paragrafo1_Bibliografia1"/>
+      <zone ulx="452" uly="778" lrx="847" lry="1182" corresp="#Paragrafo2_Bibliografia1"/>
+    </surface>
+
+
+    <surface xml:id="imgr6">
+      <graphic url='./pages/img6.png' width='859.4px' height='1237.4px' />
+      <zone ulx="17" uly="67" lrx="411" lry="151" corresp="#Paragrafo2_Bibliografia1"/>
+      <zone ulx="19" uly="151" lrx="411" lry="575" corresp="#Paragrafo3_Bibliografia1"/>
+    </surface>
+
+    <surface xml:id="imgr7">
+      <graphic url='./pages/img7.png' width='859.4px' height='1237.4px' />
+      <zone ulx="431" uly="821" lrx="817" lry="888" corresp="#Paragrafo1_Bibliografia2"/>
+      <zone ulx="431" uly="889" lrx="815" lry="1102" corresp="#Paragrafo2_Bibliografia2"/>
+      <zone ulx="430" uly="1103" lrx="819" lry="1167" corresp="#Paragrafo3_Bibliografia2"/>
+    </surface>
+
+
+    <surface xml:id="imgr8">
+      <graphic url='./pages/img8.png' width='859.4px' height='1237.4px' />
+      <zone ulx="50" uly="93" lrx="434" lry="284" corresp="#Paragrafo3_Bibliografia2"/>
+      <zone ulx="50" uly="286" lrx="435" lry="702" corresp="#Paragrafo4_Bibliografia2"/>
+      <zone ulx="51" uly="704" lrx="431" lry="851" corresp="#Paragrafo5_Bibliografia2"/>
+    </surface>
+
+    <surface xml:id="imgr9">
+      <graphic url='./pages/img9.png' width='859.4px' height='1237.4px' />
+      <zone ulx="449" uly="901" lrx="826" lry="949" corresp="#Paragrafo1_Notizie"/>
+      <zone ulx="449" uly="946" lrx="819" lry="1082" corresp="#Paragrafo2_Notizie"/>
+    </surface>
+
+  </facsimile>
+
+
+
+
+
+
+
+
+  <text xml:lang="it">
+    <group>
+      <text xml:id="QuestioneCarrara">        <!--UNA QUESTIONE SOCIALE A CARRARA-->
+        <body>
+          <div xml:id="img1">
+            <head rend="center">UNA QUISTIONE SOCIALE A CARRARA</head>
+            <ab xml:id="Paragrafo1_Una_questione_sociale_a_Carrara">
+              <lb n="1"/>
+Due anni fa, quasi nessuno parlava della questione so-
+              <lb n="2" break="no"/>
+ciale in <placeName ref="#S_IT">Italia</placeName>, e chi ne parlava era tenuto per uno che si
+              <lb n="3"/>
+dilettasse in duelli con i mulini a vento. Oggi non v'è uomo
+              <lb n="4"/>
+politico di qualche valore, si chiami esso <persName ref="#P_AG">Bertani</persName>,              <persName ref="#P_MM">Minghetti</persName>,
+              <lb n="5"/>
+o abbia un nome meno conosciuto, che non si senta, nei suoi
+              <lb n="6"/>
+discorsi agli elettori, obbligato a toccar della questione
+              <lb n="7"/>
+sociale. Questa disgraziatamente principia ad imporsi da
+              <lb n="8"/>
+sè, e spesso sotto la sua forma peggiore. Pare che il 
+              <lb n="9"/>
+nostro vecchio spirito settario voglia non più scomparire
+              <lb n="10"/>
+o mutare del tutto natura, ma pigliare una forma nuova;
+              <lb n="11"/>
+cessare di essere semplicemente politico per divenire inter-
+              <lb n="12" break="no"/>
+nazionale.È un fatto concordemente affermato che i paesi
+              <lb n="13"/>
+di <placeName ref="#S_R">Romagna</placeName>, per esempio, notissimi per le loro società se-
+              <lb n="14" break="no"/>
+grete d'una volta, sono quelli appunto sui quali la pianta
+              <lb n="15"/>
+dell'<orgName ref="#O_INT">Internazionale</orgName> ha comiciato già a stendere più larghe
+              <lb n="16"/>
+radici. E ci troviamo in questa disgraziata condizione che,
+              <lb n="17"/>
+non studiata nè presa in mano dalle classi agiate, questa qui-
+              <lb n="18" break="no"/>
+stione, dove s'affaccia nelle varie parti d'<placeName ref="#S_IT">Italia</placeName>, sorge sotto for-
+              <lb n="19" break="no"/>
+ma di una quistione di sicurezza pubblica. Onde s'impone
+              <lb n="20"/>
+la necessità di reprimere prima d'ogni altra cosa le manife-
+              <lb n="21" break="no"/>
+stazioni esterne al male, e l'indole stessa di queste mani-
+              <lb n="22" break="no"/>
+festazioni toglie a coloro che sono minacciati da esse la se-
+              <lb n="23" break="no"/>
+renità di giudizio necessaria per rintracciarne l'origine ed
+              <lb n="24"/>
+osservarla. Così le nostre classi agiate passano dall'igno-
+              <lb n="25" break="no"/>
+anza del pericolo alla paura del medismo senza transi-
+              <lb n="26" break="no"/>
+zione, senza aver avuto agio di scorgerne l'indole e le
+              <lb n="27"/>
+cagioni e, consigliate dalla paura, non vedono rimedio che 
+              <lb n="28"/>
+nelle represioni. Sicchè proseguendo in <placeName ref="#S_IT">Italia</placeName> per la via
+              <lb n="29"/>
+che accenniamo, le rappresaglie chiamando rappresaglie,
+              <lb n="30"/>
+siamo minacciati di cadere alla lunga in una guerra di classi
+              <lb n="31"/>
+più o meno palese dove i due avversari non saranno stati
+              <lb n="32"/>
+mai a contatto altro che per battersi, e non avranno cessato
+              <lb n="33"/>
+un momento d'ignorarsi assolutamente l'un l'altro. Di quan-
+              <lb n="34" break="no"/>
+do in quando, ora in una parte ora nell'altra d' <placeName ref="#S_IT">Italia</placeName>, si
+              <lb n="35"/>
+manifestano i sintomi di una siffatta condizione di cose. Le
+              <lb n="36"/>
+forme variano a seconda dei luoghi e delle circostanze, a
+              <lb n="37"/>
+seconda dlle cagioni del disordine, ma v'è sempre un fatto
+              <lb n="38"/>
+costante ed è che di fronte a questo problema, l'organismo
+              <lb n="39"/>
+governativo non offre risorse e non ha altri mezzi che i
+              <lb n="40"/>
+              <orgName ref="#O_CAR">carabinieri</orgName>, le guardie di <orgName ref="O_QUEST">questura</orgName> e la truppa. E ne tro-
+              <lb n="41" break="no"/>
+viamo un esempio di più in ciò che sta adesso accadendo a
+              <lb n="42"/>
+              <placeName ref="#S_C">Carrara</placeName>.
+            </ab>
+            <ab xml:id="Paragrafo2_Una_questione_sociale_a_Carrara">
+              <lb n="43"/>
+Il paese di <placeName ref="#S_C">Carrara</placeName> è noto a tutti perchè la la fama dei suoi
+              <lb n="44"/>
+marmi corre il mondo, e le sue cave sono sorgente di pro-
+              <lb n="45" break="no"/>
+duzione e di ricchezza per l' <placeName ref="#S_IT">Italia</placeName>. In quel <orgName ref="#S_COM">Comune</orgName>, com-
+              <lb n="46" break="no"/>
+presa l'<placeName ref="#S_A">Avenza</placeName> e la <placeName ref="#S_MDC">Marina</placeName>, sono continuamente agglomerati
+              <lb n="47"/>
+ed occupati molti lavoranti ed operai che ascendono ad
+              <lb n="48"/>
+oltre 4000, divisi in tante piccole classi; dai minatori e
+              <lb n="49"/>
+cavatori, fino agli stazzatori, e a quei valenti scalpellini
+              <lb n="50"/>
+di cui si vanta <placeName ref="#S_F">Firenze</placeName>, e che incontriamo spesso negli studi
+              <lb n="51"/>
+di scultori stranieri. La massima parte di cotesti operai
+              <lb n="52"/>
+mena una vita tristissima. Vivono segregati da ogni con-
+              <lb n="53" break="no"/>
+tatto civile, e della istruzione, in cui il <orgName ref="#O_COM">Comune</orgName> spende vi-
+              <lb n="54" break="no"/>
+stose somme, non profittano affatto. Essi partono la mattina
+              <lb n="55"/>
+dal paese con una fiasca d'acqua e un pane; fanno delle
+              <lb n="56"/>
+miglia per sentieri fangosi e raggiungono il luogo del lavoro,
+              <lb n="57"/>
+solitudine aspra e selvaggia degna spesso di un nido d'aqui-
+              <lb n="58" break="no"/>
+le, esposta sempre al sole che acceca e brucia su quelle
+              <lb n="59"/>
+nude biancane, o alla pioggia, che mutata in torrenti, tra-
+              <lb n="60" break="no"/>
+scina i ciottoli e le scaglie del marmo. Là si prepara e si
+              <lb n="61"/>
+accende la mina, cagione non di rado di brutti accidenti,
+              <lb n="62"/>
+che stacca il blocco, il quale va rovinando giù lungo la
+              <lb n="63"/>
+costa, quando non balza spaventosamente, battendo a dritta
+              <lb n="64"/>
+e a sinistra, ferendo spesso, uccidendo qualche volta uo-
+              <lb n="65" break="no"/>
+mini che attendono ad altri lavori. Ormai le disgrazie sono
+              <lb n="66"/>
+così frequenti, che nessuno se ne occupa più; nessuno sor-
+              <lb n="67" break="no"/>
+veglia seriamente che siano presi dei provvedimenti per
+              <lb n="68"/>
+la sicurezza dei lavoranti; e si lascia che lo scoppio delle
+              <lb n="69"/>
+mine si avverta nel modo primitivo per mezzo di ragazzi
+              <lb n="70"/>
+che corrono gridando; mezzo per lo più incompleto e insuf-
+              <lb n="71" break="no"/>
+ficiente.
+            </ab>
+            <ab xml:id="Paragrafo3_Una_questione_sociale_a_Carrara">
+              <lb n="72"/>
+I salari variano a seconda delle categorie degli operai;
+              <lb n="73"/>
+ma il maggior numero di essi ha da due lire a due lire e
+              <lb n="74"/>
+mezzo il giorno. Accumulano una parte del danaro per
+              <lb n="75"/>
+consumarlo la domenica a mangiare un po' meglio, e a bere
+              <lb n="76"/>
+un po' troppo. In cotesto centro di uomini, che certo non si
+              <lb n="77"/>
+occupano di politica, abbandonati completamente a sè stessi,
+              <lb n="78"/>
+alle fatiche, ai pericoli del loro lavoro e da chi li impiega e
+              <lb n="79"/>
+dalle autorità; e che non sanno altro di chi li fa lavorare
+              <lb n="80"/>
+se non che l'opera loro serve ad arricchirli, l'<orgName ref="#O_INT">Internazionale</orgName>,
+              <lb n="81"/>
+più avveduta del <orgName ref="#O_GOV">Governo</orgName>, dei signori e della borghesia,
+              <lb n="82"/>
+ha trovato un terreno facile per seminare le sue teorie e
+              <lb n="83"/>
+l'odio per le classi abbienti. Così è sorta fra loro una so-
+              <lb n="84" break="no"/>
+cietà detta la Spartana, non dall'antica <placeName ref="#S_S">Sparta</placeName>, ma dal verbo
+              <lb n="85"/>
+spartire; parola di etimologia inesatta e di esattissimo con-
+              <lb n="86" break="no"/>
+cetto. I proprietari lo sanno, ma non vogliono darle perso
+              <lb n="87"/>
+per non darsene pensiero. Pare che essi considerino tutto
+              <lb n="88"/>
+questo come roba che non li riguarda e di competenza esclu-
+              <lb n="89" break="no"/>
+siva delle autorità di pubblica sicurezza, e che ignorino
+              <lb n="90"/>
+quale importante ufficio pubblico imponga loro la po-
+              <lb n="91" break="no"/>
+sizione sociale. Molti di essi hanno abbandonato anco le cose
+              <lb n="92"/>
+ comune; sperano che non succeda mai nulla, e in tutti
+              <lb n="93"/>
+i casi contano sulla protezione di una compagnia o di un bat-
+              <lb n="94" break="no"/>
+taglione di soldati. Difatti, allorchè, e non è gran tempo, si
+              <lb n="95"/>
+scoprì che cotesta società Spartana era in intimo rapporto
+              <lb n="96"/>
+cogli operai internazionali dei cantieri della <placeName ref="#S_LP">Spezia</placeName>, dove
+              <lb n="97"/>
+si ebbe timore di un colpo di mano e si accrebbero le guar-
+              <lb n="98" break="no"/>
+die e le sentinelle, anche a <placeName ref="#S_C">Carrara</placeName> la guarnigione fu por-
+              <lb n="99" break="no"/>
+tata da una a due compagnie. E probabilmente questo
+              <lb n="100"/>
+fatto bastò allora a calmare gli animi turbati di alcuni cit-
+              <lb n="101" break="no"/>
+tadini, che sempre coll'aumento di nuove truppe risolvereb-
+              <lb n="102" break="no"/>
+bero le questioni della educazione popolare, e dei rapporti
+              <lb n="103"/>
+colle classi lavoratrici. In questi ultimi giorni i sintomi
+              <lb n="104"/>
+di agitazione si sono rinnovati. Sono dimostrazioni di strada
+              <lb n="105"/>
+poco importanti per sè stesse, ma alla nuova manifestazione
+              <lb n="106"/>
+del male non si pensa di provvedere che con una nuova
+              <lb n="107"/>
+dose del solito rimedio: più truppa e più <orgName ref="#O_CAR">carabinieri</orgName>.
+            </ab>
+            <ab xml:id="Paragrafo4_Una_questione_sociale_a_Carrara">
+              <lb n="108"/>
+Ma, se i signori e la borghesia non fanno nulla, e non
+              <lb n="109"/>
+si danno la pena di studiare quelle speciali condizioni locali,
+              <lb n="110"/>
+neanche v'è da sperare molto dalll'autorità governativa. Essa
+              <lb n="111"/>
+è rappresentata in <placeName ref="#S_C">Carrara</placeName> dal pretore, dal delegato e dal
+              <lb n="112"/>
+maresciallo dei <orgName ref="#O_CAR">carabinieri</orgName>. Il primo occupato, quasi assor-
+              <lb n="113" break="no"/>
+bito dai giudizi e dalle istruzioni penali; gli altri due, rap-
+              <lb n="114" break="no"/>
+presentanti diretti dell'autorità politica, anche se eccellenti,
+              <lb n="115"/>
+non possono avere studi, cognizioni, larghezza d'idee suffi-
+              <lb n="116" break="no"/>
+ciente a vedere e comprendere il lato sociale ed economico 
+              <lb n="117"/>
+di quella situazione. Forse il pretore penserà, coll'ammo-
+              <lb n="118" break="no"/>
+nizione, a condurre fino al domicilio coatto i caporioni di
+              <lb n="119"/>
+quella specie di sètta, se ciò non parrà impolitico ai supe-
+            </ab>
+          </div>
+          <pb n="2" xml:id="Paragrafo4_p2"/>
+          <div xml:id="img2">
+            <ab>
+              <lb n="120" break="no"/>
+riori. Certo al primo cenno di moto, al primo spargimento
+              <lb n="121"/>
+di sangue, e non ce lo auguriamo, saremo meglio informati
+              <lb n="122"/>
+di ora, perchè allora, allora soltanto, il governo saprà ordi-
+              <lb n="123" break="no"/>
+nare un'inchiesta. Che cosa si aspetti non si sa. Ci può 
+              <lb n="124"/>
+essere qualche dubbio al mondo, che da un tale stato di cose
+              <lb n="125"/>
+debbano sorgere, prima o poi, seri pericoli? Questo dubbio 
+              <lb n="126"/>
+solamente non basterebbe ad imporre il fatto agli studi
+              <lb n="127"/>
+dell'autorità sociale?
+            </ab>
+            <ab xml:id="Paragrafo5_Una_questione_sociale_a_Carrara">
+              <lb n="128"/>
+Se percorriamo l'<placeName ref="#S_IT">Italia</placeName> da un capo all'altro, noi trovia-
+              <lb n="129" break="no"/>
+mo, dove più, dove meno, sotto mille forme, materia quasi
+              <lb n="130"/>
+continua alle stesse osservazioni. E dove più dove meno
+              <lb n="131"/>
+troviamo egualmente inconsci dei pericoli che minacciano il
+              <lb n="132"/>
+nostro avvenire così la nostra borghesia come il nostro go-
+              <lb n="133" break="no"/>
+verno che la rappresenta fedelmente.
+            </ab>
+          </div>
+        </body>
+      </text>
+
+      <text xml:id="Lettere_militari">        <!--LETTERE MILITARI DELLE PRESENTI CONDIZIONI DEI CAPITANI DI FANTERIA-->
+        <body>
+          <div xml:id="img3">
+            <head rend="center">
+              <hi rend="bold">LETTERE MILITARI</hi>
+              <lb/>
+              <hi rend="italic">Delle presenti condizioni dei capitani di fanteria</hi>
+            </head>
+            <ab xml:id="Paragrafo1_Lettere_militari">
+              <lb n="134"/>
+Una delle più tristi conseguenze che nascono dalle stret-
+              <lb n="135" break="no"/>
+tezze finanziarie dello <orgName ref="#O_STAT">Stato</orgName>, come da quelle delle famiglie,
+              <lb n="136"/>
+si è, che non si provvede se non a quei bisogni la cui ne-
+              <lb n="137" break="no"/>
+cessità si fa sentire in modo inesorabile, trascurando que-
+              <lb n="138" break="no"/>
+gli altri, non meno essenziali, ai quali si può altrimenti ri-
+              <lb n="139" break="no"/>
+mediare comecchessia, anche a costo che ne debbano seguire
+              <lb n="140"/>
+poi danni forse irreparabili.
+            </ab>
+            <ab xml:id="Paragrafo2_Lettere_militari">
+              <lb n="141"/>
+Di siffatte trascuranze, imposte dalle poco floride con-
+              <lb n="142" break="no"/>
+dizioni finanziarie dell’<placeName ref="#S_IT">Italia</placeName>, una ve ne ha, che oltre al
+              <lb n="143"/>
+danno reale che va recando e alle dannose conseguenze
+              <lb n="144"/>
+che minaccia per l'avvenire, assume anche il carattere di
+              <lb n="145"/>
+una vera crudeltà verso una classe di persone altamente
+              <lb n="146"/>
+benemerite.
+            </ab>
+            <ab xml:id="Paragrafo3_Lettere_militari">
+              <lb n="147"/>
+Una buona parte degli ufficiali che tengono al presente
+              <lb n="148"/>
+il comando delle nostre compagnie di fanteria accorsero
+              <lb n="149"/>
+volontari sotto le bandiere nel <date>1859</date>, e fecero di poi tutte
+              <lb n="150"/>
+le campagne di guerra per le quali l’<placeName ref="#S_IT">Italia</placeName> giunse alla
+              <lb n="151"/>
+mèta delle sue aspirazioni. La loro vita fu operosissima in
+              <lb n="152"/>
+questi venti anni, sia per le lotte sostenute contro lo stra-
+              <lb n="153" break="no"/>
+niero, sia per la repressione del brigantaggio, sia per l’in-
+              <lb n="154" break="no"/>
+cessante cura della istruzione e della educazione del soldato.
+              <lb n="155"/>
+Quest’ultimo compito divenne laboriosissimo specialmente
+              <lb n="156"/>
+dopo la riduzione della ferma sotto le armi a tre anni no-
+              <lb n="157" break="no"/>
+minali, che nel fatto poi sono due anni e mezzo, e dopo
+              <lb n="158"/>
+che venne introdotta una nuova tattica della <orgName ref="#O_FAN">fanteria</orgName>. Non
+              <lb n="159"/>
+si tratta più, come per lo passato, di stare ogni giorno
+              <lb n="160"/>
+alcune ore in piazza d’arme per far eseguire alle truppe
+              <lb n="161"/>
+movimenti compassati. Si tratta ora di continue corse per
+              <lb n="162"/>
+ogni sorta di terreni, e di preferenza <choice>
+              <sic>pei</sic>
+              <corr resp="#P_FF">per i</corr>
+            </choice> più difficili; di
+            <lb n="163"/>
+frequenti passeggiate militari per dare ai soldati l’attitu-
+            <lb n="164" break="no"/>
+dine a sostenere le fatiche delle lunghe marce; di campi
+            <lb n="165"/>
+di brigata ai quali tutti i reggimenti intervengono annual-
+            <lb n="166" break="no"/>
+mente; di grandi manovre alle quali interviene ogni anno
+            <lb n="167"/>
+buona parte dell’<orgName ref="#O_ES">esercito</orgName>, e nelle quali assai di frequente
+            <lb n="168"/>
+le fatiche superano quelle della vera guerra.
+          </ab>
+          <ab xml:id="Paragrafo4_Lettere_militari">
+            <lb n="169"/>
+E tutto ciò sta bene; giacché non sarebbe possibile di
+            <lb n="170"/>
+avere altrimenti, colle ferme attuali, un esercito serio ed
+            <lb n="170"/>
+agguerrito. Ma queste fatiche, che il soldato sopporta per
+            <lb n="172"/>
+poco più di 30 mesi negli anni della gioventù, e non sono
+            <lb n="173"/>
+quindi eccessive per lui, lo sono per l’ufficiale; il quale
+            <lb n="174"/>
+col dedicarsi al servizio dello <orgName ref="#O_STAT">Stato</orgName> si destina a sopportarle
+            <lb n="175"/>
+fino ad un’età relativamente avanzata. Andando avanti ne-
+            <lb n="176" break="no"/>
+gli anni, le sue forze vanno a poco a poco scemando; e
+            <lb n="177"/>
+allora appunto che, raggiunto il grado di capitano, <choice>
+            <sic>gl’</sic>
+            <corr resp="#P_FF">gli</corr>
+          </choice> in-
+          <lb n="178" break="no"/>
+combe una maggiore responsabilità, comincia a venirgli meno
+          <lb n="179"/>
+la resistenza alle fatiche e la sua robustezza fisica va ra-
+          <lb n="180" break="no"/>
+pidamente logorandosi.
+        </ab>
+        <ab xml:id="Paragrafo5_Lettere_militari">
+          <lb n="181"/>
+Secondo i nostri ordinamenti militari, l’obbligo del ser-
+          <lb n="182" break="no"/>
+vizio che debbono prestare i cittadini è limitato fino al-
+          <lb n="183" break="no"/>
+l’età di 39 anni. A un dipresso identico è il limite d’età
+          <lb n="184"/>
+per il servizio militare negli altri paesi d’<placeName ref="#S_E">Europa</placeName>; e ciò
+          <lb n="185"/>
+perchè è generalmente ammesso che sui 40 anni un uomo
+          <lb n="186"/>
+più non è capace di resistere alle fatiche della vita mili-
+          <lb n="187" break="no"/>
+tare se non nei gradi superiori, nei quali non si cammina
+          <lb n="188"/>
+più a piedi e, tranne circostanze straordinarie, maggiori
+          <lb n="189"/>
+sono i comodi anche in mezzo ai disagi della guerra.
+        </ab>
+        <ab xml:id="Paragrafo6_Lettere_militari">
+          <lb n="190"/>
+Se fosse possibile regolare l'avanzamento in modo, che
+          <lb n="191"/>
+sui 40 anni un ufficiale, dando prove sufficenti di capacità,
+          <lb n="192"/>
+potesse venir promosso ai gradi superiori, la cosa andrebbe
+          <lb n="193"/>
+meno male. Ma si è ben lungi da questo stato di cose.
+          <lb n="194"/>
+Pochi sono gli ufficiali di <orgName ref="#O_FAN">fanteria</orgName> quali riescono ad es-
+          <lb n="195" break="no"/>
+sere promossi, non già al grado di maggiore, ma a quello
+          <lb n="196"/>
+di capitano prima di questa età; e molti, quando passano
+          <lb n="197"/>
+capitani, l'hanno oltrepassata già da lungo tempo. La me-
+          <lb n="198" break="no"/>
+dia dell’età degli attuali nostri capitani di fanteria s’av-
+          <lb n="199" break="no"/>
+vicina più ai 50 anni che non ai 40, e per la più parte di
+          <lb n="200"/>
+essi questo grado è l’ultimo della loro carriera. Ogni giorno
+          <lb n="201"/>
+le marce a piedi divengono per essi più faticose. Le eser-
+          <lb n="202" break="no"/>
+citazioni tattiche tengono dietro alle passeggiate militari,
+          <lb n="203"/>
+le grandi manovre ai campi di brigata, ed essi sono sem-
+          <lb n="204" break="no"/>
+pre davanti alle loro compagnie sostenuti solo dal senti-
+          <lb n="205" break="no"/>
+mento del dovere, ma tristi, sfiduciati, stanchi. Questi
+          <lb n="206"/>
+uomini, incanutiti sotto le armi, e verso i quali l'<placeName ref="#S_IT">Italia</placeName> ha
+          <lb n="207"/>
+tanti obblighi di riconoscenza, sono davvero martiri del
+          <lb n="208"/>
+dovere e sono veramente come i dannati ridotti a disperare,
+          <lb n="209"/>
+perchè:
+          <lg rend="center">
+            <l>Nulla speranza gli conforta mai.</l>
+            <l>Non che di posa, ma di minor pena.</l>
+          </lg>
+        </ab>
+        <ab xml:id="Paragrafo7_Lettere_militari">
+          <lb n="210"/>
+E non creda il lettore che queste tinte siano cariche oltre
+          <lb n="211"/>
+misura. A convincersene ne parli al primo ufficiale di <orgName ref ="#O_FAN">fan-
+          <lb n="212" break="no"/>
+teria</orgName> col quale s’imbatterà, e gli domandi quanti capitani
+        <lb n="213"/>
+del suo reggimento sarebbero in grado di entrare in cam-
+        <lb n="214" break="no"/>
+pagna. Se gli sarà risposto la metà, sarà molto, e forse
+        <lb n="215"/>
+sarà troppo; giacché c’è da metter pegno, che di quella
+        <lb n="216"/>
+metà di capitani giudicati atti ad entrare in campagna,
+        <lb n="217"/>
+una buona metà almeno, anche senza esser tocca dal piombo
+        <lb n="218"/>
+nemico, sarà costretta a rimanere indietro prima che la
+        <lb n="219"/>
+guerra sia finita.
+      </ab>
+      <ab xml:id="Paragrafo8_Lettere_militari">
+        <lb n="220"/>
+Non si tratta perciò soltanto di una questione di uma-
+        <lb n="221" break="no"/>
+nità, ma si tratta anche e soprattutto di una questione
+        <lb n="222"/>
+militare, che sotto un aspetto modesto nasconde una im-
+        <lb n="223" break="no"/>
+portanza capitale. Egli è evidente, che se entrando in cam-
+        <lb n="224" break="no"/>
+pagna una buona parte delle compagnie dovrà lasciar in-
+        <lb n="225"/>
+dietro i suoi capitani, il danno che ne risulterà sarà grave
+        <lb n="226"/>
+assai. Ma più grave ancora sarà il danno che risulterà dalla
+        <lb n="227"/>
+mancanza di sufficente forza fisica nei capitani che entre-
+        <lb n="228" break="no"/>
+ranno in campagna. Essi, se ne può esser certi, esauri-
+        <lb n="229" break="no"/>
+ranno fino all’ ultimo centellino di energia per rimanere
+        <lb n="230"/>
+alla testa dei propri soldati; ma si può egli ragionevol-
+        <lb n="231" break="no"/>
+mente sperare che di questa energia ne rimarrà loro a suf-
+        <lb n="232" break="no"/>
+ficenza per stabilire e sorvegliare a dovere una linea di
+        <lb n="233"/>
+avamposti dopo una lunga marcia, e per trascinare all’at-
+        <lb n="234" break="no"/>
+tacco la propria compagnia dopo lunghe ore di combatti-
+        <lb n="235" break="no"/>
+mento sotto la sferza del sole, precedute da una marcia
+        <lb n="236"/>
+notturna, da un lungo digiuno e da parecchie settimane e
+        <lb n="237"/>
+mesi di bivacco? La forza morale può molto, ma non può
+        <lb n="238"/>
+far sì che sia possibile ciò che non è possibile.
+      </ab>
+      <ab xml:id="Paragrafo9_Lettere_militari">
+        <lb n="239"/>
+Vi fu chi sperò trovare un rimedio a questo stato dì
+        <lb n="240"/>
+cose in un acceleramento generale di carriera; ma ben
+        <lb n="241"/>
+presto dovette riconoscere, come già altri lo hanno dovuto
+        <lb n="242"/>
+riconoscere prima di noi, che il grado di capitano costi-
+        <lb n="243" break="no"/>
+tuirà sempre ciò che si suol dire il bastone da Maresciallo
+      </ab>
+    </div>
+    <pb n="4"/>
+    <div xml:id="img4">
+      <ab>
+        <lb n="244"/>
+della grande maggioranza degli ufficiali. Pare che ora si
+        <lb n="245"/>
+stia studiando al <orgName ref="#O_MIN">Ministero</orgName> il modo di stabilire una posi-
+        <lb n="246" break="no"/>
+zione intermedia fra l’attività e la giubilazione per acco-
+        <lb n="247" break="no"/>
+gliervi quegli ufficiali, che senza aver diritto al riposo, non
+        <lb n="248"/>
+hanno più attitudine al servizio attivo. Sarà questo un pal-
+        <lb n="249" break="no"/>
+liativo costoso, che può essere utile ed anzi necessario ora
+        <lb n="250"/>
+che le cose si sono lasciate venire allo stato presente, ma
+        <lb n="251"/>
+che non risolverà se non incompletamente la questione, non
+        <lb n="252"/>
+impedirà per l’avvenire il rapido logoramento dei quadri,
+        <lb n="253"/>
+e priverà l'<orgName ref="#O_ES">esercito</orgName> attivo della cooperazione di molti spe-
+        <lb n="254" break="no"/>
+rimentati ufficiali.
+      </ab>
+      <ab xml:id="Paragrafo10_Lettere_militari">
+        <lb n="255"/>
+Giacché si è tanto copiato dalla <placeName ref="#S_P">Prussia</placeName>, perchè non si
+        <lb n="256"/>
+è fino ad ora copiato ciò che da essa si fa <choice>
+        <sic>pei</sic>
+        <corr resp="#P_FF">per i</corr>
+      </choice> capitani, e
+      <lb n="257"/>
+che fin dalla nostra infanzia abbiamo sentito lodare quando
+      <lb n="258"/>
+ancora non bastava che una cosa venisse di là per esser
+      <lb n="259"/>
+creduta perfetta? Perchè non si mette a cavallo il capitano
+      <lb n="260"/>
+di <orgName ref="#O_FAN">fanteria</orgName> acciò possa rimanere senza troppa fatica alla
+      <lb n="261"/>
+testa dei suoi soldati, malgrado l'avanzata età, anche du-
+      <lb n="262" break="no"/>
+rante le lunghe marce? Perchè non si forma una prima
+      <lb n="263"/>
+classe di capitani largamente retribuita, che possa costi-
+      <lb n="264" break="no"/>
+tuire un sufficente termine di carriera per gli ufficiali di
+      <lb n="265"/>
+limitate aspirazioni?
+    </ab>
+    <ab xml:id="Paragrafo11_Lettere_militari">
+      <lb n="266"/>
+Di ciò si è parlato più volte. Anzi, del mettere a cavallo
+      <lb n="267"/>
+i capitani di fanteria se ne discorre ogni anno nel <orgName ref="#O_PARLM">Parla-
+      <lb n="268"/>
+mento</orgName> in occasione della discussione del bilancio della
+    <lb n="269"/>
+guerra. Si tratterebbe di una spesa di mezzo milione, <choice>
+    <sic>colla</sic>
+    <corr resp="#P_FF">con la</corr>
+  </choice>
+  <lb n="270"/>
+quale si infonderebbe nelle file della nostra <orgName ref="#O_FAN">fanteria</orgName> un
+  <lb n="271"/>
+vigore che le farà forse difetto, e non per colpa sua, il
+  <lb n="272"/>
+giorno delle prove; e si compirebbe ad un tempo un atto
+  <lb n="273"/>
+di umanità e di giustizia verso uomini che da lunghi anni
+  <lb n="274"/>
+servono il Re ed il paese con amore, e che potrebbero per
+  <lb n="275"/>
+tal modo servirli utilmente per molti anni ancora.
+</ab>
+<ab xml:id="Paragrafo12_Lettere_militari">
+  <lb n="276"/>
+L’utilità, la convenienza di far ciò sono evidenti; e non
+  <lb n="277"/>
+meno evidente è la buona volontà dei Ministri della guerra
+  <lb n="278"/>
+che si sono succeduti. Eppure nei Reggimenti di <orgName ref="#O_FAN">fanteria</orgName>
+  <lb n="279"/>
+quando si parla dei cavalli dei capitani se ne parla per
+  <lb n="280"/>
+ironia, e non sono mancate su questo triste argomento nep-
+  <lb n="281" break="no"/>
+pure le lepide illustrazioni dei giornali umoristici.
+</ab>
+<ab xml:id="Paragrafo13_Lettere_militari">
+  <lb n="282"/>
+Gli è che tanti sono nell’<orgName ref="#O_ES">Esercito</orgName> i bisogni ai quali si
+  <lb n="283"/>
+è costretti di provvedere a suon di quattrini, che non ne
+  <lb n="284"/>
+rimane per provvedere a quelli cui pel momento si può
+  <lb n="285"/>
+provvedere alla meglio a suon di gobba. Ma la guerra la
+  <lb n="286"/>
+fanno gli uomini e non i bilanci; e se per risparmiare i
+  <lb n="287"/>
+bilanci si sciupano gli uomini, e specialmente quelli che
+  <lb n="288"/>
+debbono comandare agli altri, si corre il rischio di accor-
+  <lb n="289" break="no"/>
+gersi poi troppo tardi, che l'economia che si è creduto di
+  <lb n="290"/>
+fare fu scialacquo, crudele e irreparabile scialacquo. C
+</ab>
+</div>
+</body>
+</text>
+<text xml:id="Bibliografia1"><!--BIBLIOGRAFIA VOLUME 1 FASCICOLO 4-->
+<body>
+<div xml:id="img5">
+<head rend="center">
+  <hi rend="bold">BIBLIOGRAFIA</hi>
+  <lb/>
+  <hi rend="italics">Letteratura e Filologia</hi>
+</head>
+<ab xml:id="Paragrafo1_Bibliografia1">
+  <lb n="291"/>
+  <persName ref="#P_DL">D.Lidivati</persName>.  <title>Il Galateo letterario del XIX secolo</title>. —  <placeName ref="#S_M">Mi-
+    <lb n="292" break="no"/>
+lano</placeName>,  <date>1877</date>.
+  <lb n="293"/>
+Se ci occupiamo di questo libretto, è unicamente perchè
+  <lb n="294"/>
+rappresenta una tendenza del nostro paese e del nostro
+  <lb n="295"/>
+tempo. L’autore nasconde sotto il titolo innocente del suo
+  <lb n="296"/>
+opuscolo una forte invettiva contro ogni novità nell’arte
+  <lb n="297"/>
+come nella critica, e si adira specialmente contro coloro che
+  <lb n="298"/>
+osano studiare i libri tedeschi. La cosa non è nuova: ab-
+  <lb n="299" break="no"/>
+biamo in <placeName ref="#S_IT">Italia</placeName> una falange di uomini, che, ignorando com-
+  <lb n="300" break="no"/>
+piutamente le lingue e le letterature straniere, urlano contro
+  <lb n="301"/>
+coloro che le studiano e che credono necessario di studiarle.
+</ab>
+<ab xml:id="Paragrafo2_Bibliografia1">
+  <lb n="302"/>
+Nè, veramente, metterebbe conto di occuparsi di loro, se non
+  <lb n="303"/>
+ci fosse il pericolo che i giovani, se non altro per pigrizia,
+  <lb n="304"/>
+dessero ascolto alle loro parole. E per questa ragione che noi
+  <lb n="305"/>
+crediamo di dover rilevare alcuni errori del signor <persName ref="#P_DL">Lidivati</persName>
+  <lb n="306"/>
+errori, se vogliamo, dettati a lui da un fervido amore di
+  <lb n="307"/>
+patria, ma errori sempre, ed anzi tanto più pericolosi, per
+  <lb n="308"/>
+chè abbigliati colla veste di un esagerato e falso patriot-
+  <lb n="309"/>
+tismo. Scegliamo, tra mille, questo aureo periodo : <quote>« V’ha
+  <lb n="310"/>
+chi ci ammonisce....doversi preferire le cronache, le fole
+  <lb n="311"/>
+teutoniche, le leggende di frati ignoranti alle istorie; e i
+  <lb n="312"/>
+rozzi canti delle plebi, o quelli di superstiziose e barbare
+  <lb n="313"/>
+schiatte, alla divina arte culta dei preti, e la mitologia in-
+  <lb n="314" break="no"/>
+diana e la teutonica alla greca ec. »</quote>Prima di tutto no-
+<lb n="315" break="no"/>
+tiamo che il verbo preferire qui è fuor di luogo. Non si
+<lb n="316"/>
+tratta di preferire, ma di studiare anche le cronache e le
+<lb n="317"/>
+leggende; e di studiarle appunto perchè esse sono le fonti
+<lb n="318"/>
+delle storie posteriori. Stando a quello che dice il signor <persName ref="#P_DL">Lidi-
+<lb n="319" break="no"/>
+vati</persName>, quasi tutta la raccolta dei <title>
+<foreign xml:lang="la">Perum Italicarum Scrip-
+<lb n="320" break="no"/>
+tores</foreign>
+</title> sarebbe da gettare sul fuoco, perchè una gran parte
+<lb n="321"/>
+di quello che c’è dentro, c scritto da frati ignoranti. Che
+<lb n="322"/>
+il <persName ref="#P_M">Muratori</persName> fosse pure, come noi, ammalato di germanismo?
+<lb n="323"/>
+Quanto poi ai <quote>« rozzi canti delle plebi, »</quote> il signor <persName ref="#P_DL">Livaditi</persName>
+<lb n="324"/>
+sa senza dubbio che qualcheduno crede che da essi sieno
+<lb n="325"/>
+venuti formandosi dei grandi poemi. Ma anche prescin-
+<lb n="326" break="no"/>
+dendo da questo, anche volendo restringere molto, anzi im-
+</ab>
+</div>
+<pb n="6"/>
+<div xml:id="img6">
+<ab>
+<lb n="327" break="no"/>
+piccolire la questione, o come è che <persName ref="#P_LDM">Lorenzo <addName type="epithet">il Magnifico</addName>
+</persName>
+<lb n="328"/>
+e il <persName ref="#P_AP">Poliziano</persName> studiavano ed imitavano codesti canti? Che
+<lb n="329"/>
+anch'essi fossero malati di germanismo? Resta la <quote>« mito-
+<lb n="330" break="no"/>
+logia indiana.»</quote> Ma per essa noi non spenderemo una sola
+<lb n="331"/>
+parola.
+</ab>
+<ab xml:id="Paragrafo3_Bibliografia1">
+<lb n="332"/>
+Quando uno ha la disgrazia di voler disconoscere que-
+<lb n="333" break="no"/>
+sto che è fra i più belli, più ricchi, più fecondi rami di
+<lb n="334"/>
+studio del nostro tempo, non c’è che da compiangerlo. Ma,
+<lb n="335"/>
+pur compiangendolo, ammonirlo che il galateo letterario di
+<lb n="336"/>
+tutti i secoli insegna che si deve parlare solamente delle
+<lb n="337"/>
+cose che si sanno, e delle altre tacere. Ora noi siamo quasi
+<lb n="338"/>
+sicuri che il signor <persName ref="#P_DL">Lidivati</persName> non conosce nè la lingua san-
+<lb n="339"/>
+scrita, nè la lingua tedesca, e non intendiamo quindi come
+<lb n="340"/>
+faccia a disprezzare la mitologia indiana e la letteratura
+<lb n="341"/>
+germanica. Egli ironicamente insegna al lettore di farsi
+<lb n="342"/>
+<quote>« tedesco nel pensare, tedesco nello scrivere, e di mostrarsi
+<lb n="343"/>
+sistematicamente fastidito di tutto ciò che è italiano. »</quote> Noi,
+<lb n="344"/>
+senza ironia, diremo a lui ch’egli non sa quello che sia il
+<lb n="345"/>
+pensiero tedesco, ch'egli non conosce i progressi che hanno
+<lb n="346"/>
+fatto gli studi da trenta anni a questa parte; e gli diremo
+<lb n="347"/>
+ancora che, per essere italiano, bisogna cominciare da sa-
+<lb n="348" break="no"/>
+pere un po’ meglio la propria lingua. Che verbi sono fon-
+<lb n="349" break="no"/>
+damentarsi e complessionarsi? Li ha forse trovati il signor
+<lb n="350"/>
+<persName ref="#P_DL">Lidivati</persName> in qualche scrittore dell’aurco trecento? Che cosa
+<lb n="351"/>
+vuol dire elementandosi? Che senso ha questo periodo:
+<lb n="352"/>
+<quote>« Ora che un novissimo sole illustra la nostra mente,lo
+<lb n="353"/>
+immaturo di essa è giocondato e nutrito da pensamenti....
+<lb n="354"/>
+che i nostri maggiori non avrebbero mai neanche veduto
+<lb n="355"/>
+in sogno? »</quote> Che cosa significa avvirtutate? Dissopra va
+<lb n="356"/>
+scritto con due ss o con una s sola? In un galateo letterario
+<lb n="357"/>
+queste si potrebbero davvero chiamare sgarbataggini.
+</ab>
+</div>
+</body>
+</text>
+<text xml:id="Bibliografia2"><!--BIBLIOGRAFIA VOLUME 1 FASCICOLO 25-->
+<body>
+<div xml:id="img7">
+<head rend="center">BIBLIOGRAFIA</head>
+
+<ab xml:id="Paragrafo1_Bibliografia2">
+
+<lb n="358"/>
+<persName ref="#P_IB">I. Baccini</persName>. 
+<title>Tavole e Cose vere dichiarate da una mamma ai</title>
+
+<lb n="359"/>
+    suoi figliuoli. —
+<placeName ref="#S_F">Firenze</placeName>,
+<orgName ref="#O_FP">F. Paggi</orgName>,
+<date>1878</date>.
+
+<lb n="360"/>
+    —<title>I Piccoli Viaggiatori. Viaggio nella China.</title> —
+
+<lb n="361"/>
+<placeName ref="#S_F">Firenze</placeName>,
+<orgName ref="#O_FP">F. Paggi</orgName>,
+<date>1878</date>.
+
+</ab>
+
+
+
+
+
+
+
+
+<ab xml:id="Paragrafo2_Bibliografia2">
+<lb n="362"/>
+Ambedue queste operette fanno parte della <orgName ref="#O_BS">Biblioteca
+<lb n="363"/>
+scolastica</orgName> che l’editore loro ha cominciato a pubblicare già
+<lb n="364"/>
+da più anni, iniziandola con la ristampa dei lavori già ce-
+<lb n="365" break="no"/>
+lebri del <persName ref="#P_PT">Thouar</persName> e del <persName ref="#P_TRT">Trenta</persName>. Nella prima le <title>Favole</title> sono
+<lb n="366"/>
+scelte quasi sempre con molto discernimento e gusto tra
+<lb n="367"/>
+le migliori che abbia la nostra letteratura, la quale di buone
+<lb n="368"/>
+davvero e alla portata dell’intelligenza dei bambini disgra-
+<lb n="369" break="no"/>
+ziatamente ne ha poche. Le <title>Cose vere</title> sono invece brevi
+<lb n="370"/>
+raccontini intercalati alle favole che ne illustrano il senso
+<lb n="371"/>
+e dove occorre ne correggono la morale. E alcuni di questi
+<lb n="372"/>
+raccontini, scritti tutti con bel garbo e in ottima lingua,
+<lb n="373"/>
+hanno così nel concetto che nella forma tanta ingenuità,
+<lb n="374"/>
+semplicità e grazia da parere quasi piccoli lavori d’arte.
+</ab>
+<ab xml:id="Paragrafo3_Bibliografia2">
+<lb n="375"/>
+Il libriccino si potrebbe dire perfetto se a tutto il resto
+<lb n="376"/>
+corrispondessero le noterelle che l’A. ha apposto a ogni
+<lb n="377"/>
+favola per chiarire il significato delle parole di uso meno
+<lb n="378"/>
+comune e dei passi meno facili. Ma qui la signora <persName ref="#P_IB">Baccini</persName>
+</ab>
+</div>
+<pb n="8"/>
+<div xml:id="img8">
+<ab>
+<lb n="379"/>
+non è stata sempre così esatta come avrebbe dovuto e fa-
+<lb n="380" break="no"/>
+cilmente potuto. Citeremo un esempio solo. Alla voce sirena
+<lb n="381"/>
+la spiegazione dice mostro favoloso degli antichi, e sta bene;
+<lb n="382"/>
+ma aggiunge poi a maniera di commento: del resto non è
+<lb n="383"/>
+altro che la foca o vitello marino (pag. 17). Ora può darsi
+<lb n="384"/>
+che dalla foca sia venuta forse la prima spinta alla fantasia
+<lb n="385"/>
+dei greci per immaginare poi la sirena; ma fare della sirena
+<lb n="386"/>
+e della foca una cosa sola ci pare davvero un po’ troppo.
+<lb n="387"/>
+E questo non è l'unico errore. A pag. 4 compare è spiegato
+<lb n="388"/>
+per compagno del padre, e a pag. 34 si dà alla voce popolo
+<lb n="389"/>
+il senso di moltitudine dove nella favola del <persName ref="#P_LP">Pignotti</persName> ha
+<lb n="390"/>
+manifestamente quello di stirpe, specie o generazione. 
+</ab>
+<ab xml:id="Paragrafo4_Bibliografia2">
+<lb n="391"/>
+Ma sono tutte piccole inesattezze in confronto a quelle
+<lb n="392"/>
+che s’incontrano nella seconda operetta. Meglio che viaggio
+<lb n="393"/>
+nella <placeName ref="#S_CI">China</placeName>, si poteva chiamare viaggio alla <placeName ref="#S_CI">China</placeName>, perchè
+<lb n="394"/>
+il libro ha 170 pagine in tutto, e 68 soltanto sono dedicate
+<lb n="395"/>
+al paese che gli dà il titolo; il quale è descritto piuttosto
+<lb n="396"/>
+nelle sue singolarità e stranezze che in quello che ha di
+<lb n="397"/>
+peculiare e veramente notevole. Ma il male maggiore sono
+<lb n="398"/>
+le notizie sbagliate che frequentemente vi si ritrovano. I pic-
+<lb n="399" break="no"/>
+coli viaggiatori partono da <placeName ref="#S_F">Firenze</placeName> non si sa bene quando,
+<lb n="400"/>
+ma certo dopo il <date>1866</date>, poiché leggono a <placeName ref="#S_L">Livorno</placeName> la la-
+<lb n="401" break="no"/>
+pide che ricorda la battaglia di <placeName ref="#S_LI">Lissa</placeName> e l’eroica morte di
+<lb n="402"/>
+<persName ref="#P_AC">Alfredo Cappellini</persName>. Se non che arrivati a <placeName ref="#S_ME">Messina</placeName> si tro-
+<lb n="403" break="no"/>
+vano le strade coi nomi che avevano prima del <date>1860</date>. Na-
+<lb n="404" break="no"/>
+vigano in un grosso legno a vapore ed hanno una continua
+<lb n="405"/>
+paura dei pesci cani, impotenti a rovesciare anche una sem-
+<lb n="406" break="no"/>
+plice barca. A <placeName ref="#S_MA">Malta</placeName> imparano che il cavaliere francese
+<lb n="407"/>
+<persName ref="#P_GDVL">Giovanni de la Valette</persName>, difendendo l’isola contro i turchi,
+<lb n="408"/>
+difese la sua dolce terra natale. Più innanzi un signore, con
+<lb n="409"/>
+con cui viaggiano, insegna loro che la pesca del corallo si
+<lb n="410"/>
+fa ordinariamente in <placeName ref="#S_SI">Sicilia</placeName>, in <placeName ref="S_CO">Corsica</placeName> e nella <placeName ref="#S_CA">Catalogna</placeName>, e
+<lb n="411"/>
+via di questo andare. Le navi corazzate non sono altro che
+<lb n="412"/>
+navi armate; e le granate nel secolo XIX restano sempre
+<lb n="413"/>
+quel che erano nel XVII piccole bombe di fuoco da tirarsi
+<lb n="414"/>
+<choice>
+<sic>colle</sic>
+<corr resp="#P_FF">con le</corr>
+</choice> mani! Forse riguardo alle granate l’A. non avrà osato
+<lb n="415"/>
+scostarsi troppo dalla definizione che ne dà il Dizionario
+<lb n="416"/>
+della Lingua Parlata di <persName ref="#P_GR">Rigutini</persName> e <persName ref="#P_PF">Fanfani</persName>.
+</ab>
+<ab xml:id="Paragrafo5_Bibliografia2">
+<lb n="417"/>
+Evidentemente la signora <persName ref="#P_IB">Baccini</persName> ha scritto il suo libro
+<lb n="418"/>
+senza una sufficente preparazione di letture e di studi.
+<lb n="419"/>
+Se invece di raccontare ai fanciulli delle scuole un viaggio
+<lb n="420"/>
+per terre e mari che non ha mai veduto, avesse parlato
+<lb n="421"/>
+loro di cose che conosce da vicino e delle quali ha scienza
+<lb n="422"/>
+e esperienza, ci avrebbe dato un volumetto da stare a pari
+<lb n="423"/>
+a quelle belle <title>Memorie di un Pulcino</title> che ha pubblicato tre
+<lb n="424"/>
+anni sono, con plauso generale.
+<lb n="425"/>
+Speriamo che lo farà un’altra volta.
+</ab>
+</div>
+</body>
+</text>
+<text xml:id="Notizie"><!--NOTIZIE-->
+<body>
+<div xml:id="img9">
+<head rend="center">NOTIZIE</head>
+<ab xml:id="Paragrafo1_Notizie">
+<lb n="426"/>
+— Viene annunziata la morte del paesista francese <persName ref="#P_GJL">Gaspard-Jean
+<lb n="427"/>
+Lacroix</persName>, all’ età di ottacinque anni. Nacque a <placeName ref="#S_TO">Torino</placeName> ed era discepolo
+<lb n="428"/>
+di <persName ref="#P_JBCC">Corot</persName>. 
+<lb n="429"/>
+<note place="right">(Academy)</note>
+</ab>
+<ab xml:id="Paragrafo2_Notizie">
+<lb n="430"/>
+— La <orgName ref="#O_TS">tipografia Salmin</orgName> di <placeName ref="#S_PD">Padova</placeName> ha mandato alla <orgName ref="#O_EXPO">Esposizione uni-
+<lb n="431" break="no"/>
+versale</orgName>un lavoro singolarissimo ed unico nel suo genere. È la <title>Divina
+<lb n="432"/>
+Commedia</title> stampata nel 1878, in un volumetto in 128°, di 500 pagine,
+<lb n="433"/>
+alto 5 centimetri o largo 3 e mezzo. Per leggere un verso del poema
+<lb n="434"/>
+non bastano gli occhiali, ma occorro una buona lente, lo che s’intendo
+<lb n="435"/>
+agevolmente pensando che i 14,233 versi della cantica stanno in due
+<lb n="436"/>
+fogli di carta da stampa, divisi in sedici parti. I nomi di <persName ref="#P_LB">Luigi Busato</persName>
+<lb n="437"/>
+correttore e di <persName ref="#P_GG">Giuseppe Geche</persName> compositore furono stampati sul fronte-
+<lb n="438" break="no"/>
+spizio; uno di essi a cagione di questo lavoro ha una malattia di occhi.
+</ab>
+<ab xml:id="Crediti_Notizie" rend="center">
+<milestone unit="rule"/>
+<lb n="439"/>
+<persName ref="#P_LF">LEOPOLDO FRANCHETTI</persName> | 
+<persName ref="#P_SS">SIDNEY SONNINO</persName>, 
+<hi rend="smallcaps">Proprietari Direttori</hi>.
+<lb n="440"/>
+<milestone unit="rule"/>
+<persName ref="#P_PP">PIETRO PAMPALONI</persName>, 
+<hi rend="italic">Gerente Responsabile</hi>.
+<milestone unit="rule"/>
+<lb n="441"/>
+<placeName ref="#S_RO">ROMA</placeName>,<date>1878</date>. — 
+<orgName ref="#O_TBA">Tipografia Barbera</orgName>.
+<lb n="442"/>
+</ab>
+</div>
+</body>
+</text>
+</group>
+</text>
+</TEI>
+            
+
+
+
+  
